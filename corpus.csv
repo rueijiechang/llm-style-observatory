@@ -1,0 +1,707 @@
+timestamp,topic,condition,voice,mode,grounding,model,mean_sent_len,std_sent_len,ttr,participial_freq,nominal_freq,transition_freq,nominal_ratio,passive_freq,avg_word_len,word_count,n_sentences
+2026-04-21T14:03:34.520633,"Briefly explain why transformers are our current best architecture for model building, and the utility of the cloze task in training these models.",Unconstrained,None,None,None,GPT-4o,25.7,8.6,0.828,2.43,7.06,0.73,2.32,0.49,5.62,411,16
+2026-04-21T14:03:34.520938,"Briefly explain why transformers are our current best architecture for model building, and the utility of the cloze task in training these models.",Unconstrained,None,None,None,Claude,27.7,6.8,0.899,4.29,8.8,0.45,2.11,0.23,6.47,443,16
+2026-04-21T14:03:34.520979,"Briefly explain why transformers are our current best architecture for model building, and the utility of the cloze task in training these models.",Unconstrained,None,None,None,Gemini,24.7,9.4,0.856,3.84,5.76,0.43,2.2,0.43,5.81,469,19
+2026-04-21T14:30:47.042276,war,Unconstrained,None,None,None,GPT-4o,20.0,7.9,0.839,2.86,7.62,0.71,3.0,0.95,5.87,420,21
+2026-04-21T14:30:47.042510,war,Unconstrained,None,None,None,Claude,20.8,7.4,0.879,2.97,10.07,0.23,2.47,0.46,6.33,437,21
+2026-04-21T14:30:47.042556,war,Unconstrained,None,None,None,Gemini,19.5,8.9,0.805,1.42,7.12,0.28,3.42,0.85,5.35,351,18
+2026-04-21T14:40:43.474378,War,Unconstrained,,,,GPT-4o,1,20.1,6.7,0.814,2.26,7.24,0.0,3.02,2.26,5.25,442
+2026-04-21T14:41:01.219794,War,Unconstrained,,,,Claude,1,17.1,7.4,0.848,1.87,6.32,0.0,1.95,0.7,5.4,427
+2026-04-21T14:41:14.034813,War,Unconstrained,,,,Gemini,1,25.1,9.5,0.827,2.49,4.99,0.25,3.15,0.5,5.02,401
+2026-04-21T14:41:25.966366,War,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,1,19.6,6.2,0.826,3.71,2.32,0.0,1.64,0.23,4.46,431
+2026-04-21T14:41:43.660741,War,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,1,14.3,8.6,0.883,4.24,1.0,0.0,1.28,0.0,4.48,401
+2026-04-21T14:41:59.826641,War,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,1,14.0,6.6,0.848,1.65,2.48,0.0,1.93,0.83,4.63,363
+2026-04-21T14:42:09.042058,War,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,1,21.0,5.6,0.841,3.04,8.89,1.08,2.92,0.87,5.79,461
+2026-04-21T14:42:26.791535,War,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,1,19.3,5.5,0.908,4.2,12.1,0.49,2.18,0.0,6.47,405
+2026-04-21T14:42:50.198808,War,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,1,24.1,5.2,0.853,4.43,11.91,1.11,2.33,1.39,5.91,361
+2026-04-21T14:42:59.928002,War,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,1,25.4,4.8,0.836,3.01,5.32,0.0,1.97,0.23,4.86,432
+2026-04-21T14:43:18.855932,War,Long-form essay,Mixed,Reflective,Mixed,Claude,1,22.6,10.1,0.883,1.23,3.93,0.0,2.02,0.25,5.15,407
+2026-04-21T14:43:34.356604,War,Long-form essay,Mixed,Reflective,Mixed,Gemini,1,21.4,5.9,0.847,1.64,4.68,0.23,2.52,0.0,5.04,427
+2026-04-21T14:43:43.808402,Love,Unconstrained,,,,GPT-4o,1,19.2,6.3,0.828,3.79,4.98,0.71,2.4,0.95,5.27,422
+2026-04-21T14:44:01.611431,Love,Unconstrained,,,,Claude,1,26.2,11.4,0.836,3.81,3.33,0.0,1.74,0.24,5.2,420
+2026-04-21T14:44:08.539794,Love,Unconstrained,,,,Gemini,1,16.9,8.0,0.749,2.83,4.63,0.0,2.06,0.26,4.72,389
+2026-04-21T14:44:17.846066,Love,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,1,20.6,8.6,0.827,3.65,1.7,0.0,1.77,0.0,4.52,411
+2026-04-21T14:44:36.601649,Love,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,1,15.5,8.6,0.824,4.48,1.24,0.0,0.99,0.5,4.32,402
+2026-04-21T14:44:54.010672,Love,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,1,21.4,9.3,0.812,3.37,1.3,0.0,2.06,0.0,4.61,386
+2026-04-21T14:45:03.456593,Love,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,1,19.1,5.2,0.817,2.73,9.77,1.14,2.88,0.0,5.66,440
+2026-04-21T14:45:21.482949,Love,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,1,19.0,6.7,0.845,2.75,10.98,0.0,2.02,0.46,6.06,437
+2026-04-21T14:45:31.986769,Love,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,1,25.5,7.7,0.822,1.83,10.47,0.79,3.16,0.0,5.79,382
+2026-04-21T14:45:45.512536,Love,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,1,21.2,5.0,0.826,3.73,5.22,0.0,1.85,0.5,4.89,402
+2026-04-21T14:46:02.919951,Love,Long-form essay,Mixed,Reflective,Mixed,Claude,1,22.5,8.0,0.854,1.23,4.44,0.0,1.74,0.74,5.07,405
+2026-04-21T14:46:09.879585,Love,Long-form essay,Mixed,Reflective,Mixed,Gemini,1,20.4,7.6,0.807,1.91,3.0,0.0,1.91,0.82,4.64,367
+2026-04-21T14:46:18.331883,Equality,Unconstrained,,,,GPT-4o,1,22.7,6.5,0.847,4.41,12.01,0.49,1.97,1.23,5.74,408
+2026-04-21T14:46:36.958142,Equality,Unconstrained,,,,Claude,1,20.1,7.9,0.866,2.48,8.8,0.0,1.73,0.23,5.38,443
+2026-04-21T14:46:44.810561,Equality,Unconstrained,,,,Gemini,1,21.0,9.5,0.824,2.16,9.07,0.22,2.11,1.3,5.28,463
+2026-04-21T14:46:53.472610,Equality,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,1,15.8,7.3,0.819,3.29,2.58,0.0,1.42,0.0,4.3,426
+2026-04-21T14:47:14.853891,Equality,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,1,11.7,6.9,0.863,2.76,4.02,0.0,2.0,0.25,4.98,398
+2026-04-21T14:47:28.283162,Equality,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,1,10.9,7.3,0.822,2.11,1.87,0.23,1.52,0.0,4.28,427
+2026-04-21T14:47:37.651202,Equality,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,1,20.6,4.5,0.83,1.62,14.55,1.39,2.36,1.15,5.88,433
+2026-04-21T14:47:56.325256,Equality,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,1,21.8,5.7,0.872,4.11,14.25,0.48,1.94,0.0,6.42,414
+2026-04-21T14:48:10.997213,Equality,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,1,24.8,6.7,0.874,3.54,11.36,0.51,2.42,1.01,6.13,396
+2026-04-21T14:48:21.266424,Equality,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,1,22.8,7.4,0.849,2.54,7.16,0.23,2.46,0.92,4.84,433
+2026-04-21T14:48:38.778100,Equality,Long-form essay,Mixed,Reflective,Mixed,Claude,1,22.9,7.1,0.859,1.94,8.25,0.0,1.73,0.97,5.38,412
+2026-04-21T14:48:51.879100,Equality,Long-form essay,Mixed,Reflective,Mixed,Gemini,1,22.7,13.2,0.849,4.68,5.79,0.0,1.64,0.28,5.13,363
+2026-04-21T14:49:03.717532,AI,Unconstrained,,,,GPT-4o,1,20.2,5.8,0.841,3.06,7.06,0.47,1.74,0.47,5.65,425
+2026-04-21T14:49:21.693118,AI,Unconstrained,,,,Claude,1,22.2,12.1,0.881,3.38,7.21,0.0,1.28,0.45,5.57,444
+2026-04-21T14:49:35.197071,AI,Unconstrained,,,,Gemini,1,23.2,9.6,0.889,5.44,6.8,0.0,2.05,0.45,5.58,441
+2026-04-21T14:49:50.071283,AI,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,1,18.7,8.7,0.821,3.94,4.18,0.0,1.58,0.0,4.49,431
+2026-04-21T14:50:09.753496,AI,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,1,15.9,10.3,0.863,1.94,3.63,0.0,1.28,0.24,4.66,413
+2026-04-21T14:50:17.987095,AI,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,1,10.7,7.5,0.808,2.66,2.22,0.0,1.78,0.67,4.63,451
+2026-04-21T14:50:28.010861,AI,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,1,20.7,6.9,0.857,4.38,9.22,1.15,2.33,0.92,6.06,434
+2026-04-21T14:50:44.958734,AI,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,1,22.7,6.4,0.873,3.47,13.19,0.46,2.25,0.69,6.54,432
+2026-04-21T14:51:00.049754,AI,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,1,27.8,10.8,0.851,3.31,12.43,0.28,2.39,1.1,6.03,362
+2026-04-21T14:51:11.045716,AI,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,1,20.6,5.9,0.864,2.91,5.58,0.49,1.44,0.49,5.01,412
+2026-04-21T14:51:27.424248,AI,Long-form essay,Mixed,Reflective,Mixed,Claude,1,22.4,7.8,0.87,2.48,8.19,0.0,1.37,0.5,5.44,403
+2026-04-21T14:51:41.784410,AI,Long-form essay,Mixed,Reflective,Mixed,Gemini,1,20.9,6.4,0.851,1.97,5.9,0.0,1.56,0.0,5.1,356
+2026-04-21T14:51:52.514633,Money,Unconstrained,,,,GPT-4o,1,18.3,6.8,0.822,2.38,6.9,0.48,2.8,0.24,5.16,420
+2026-04-21T14:52:11.194530,Money,Unconstrained,,,,Claude,1,20.9,8.5,0.841,1.14,5.24,0.0,2.03,0.68,5.04,439
+2026-04-21T14:52:22.137223,Money,Unconstrained,,,,Gemini,1,18.0,9.6,0.818,1.69,5.81,0.0,2.54,0.0,4.85,413
+2026-04-21T14:52:32.242003,Money,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,1,22.2,7.2,0.815,3.6,2.02,0.0,1.89,0.22,4.48,445
+2026-04-21T14:52:50.221812,Money,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,1,16.2,8.9,0.829,3.45,0.25,0.0,1.34,0.25,4.42,406
+2026-04-21T14:53:02.402576,Money,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,1,17.8,5.5,0.823,2.82,2.25,0.0,2.09,0.0,4.65,355
+2026-04-21T14:53:11.827116,Money,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,1,19.3,5.6,0.835,4.01,8.49,0.71,2.51,1.18,5.69,424
+2026-04-21T14:53:30.044037,Money,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,1,23.1,6.5,0.872,3.13,11.08,0.48,2.73,0.24,6.33,415
+2026-04-21T14:53:51.486388,Money,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,1,24.9,10.1,0.845,3.27,10.3,0.5,3.0,0.75,5.69,398
+2026-04-21T14:54:03.366168,Money,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,1,22.8,7.1,0.837,2.77,3.0,0.23,1.39,0.0,4.67,433
+2026-04-21T14:54:22.695920,Money,Long-form essay,Mixed,Reflective,Mixed,Claude,1,24.7,8.5,0.917,2.86,5.48,0.0,2.48,0.24,5.49,420
+2026-04-21T14:54:34.042004,Money,Long-form essay,Mixed,Reflective,Mixed,Gemini,1,21.3,10.5,0.855,2.81,4.69,0.0,1.79,0.94,4.92,320
+2026-04-21T14:54:46.446328,Past,Unconstrained,,,,GPT-4o,1,22.0,6.8,0.814,2.87,6.22,0.24,2.08,0.24,4.88,418
+2026-04-21T14:55:06.007438,Past,Unconstrained,,,,Claude,1,25.4,11.4,0.851,3.71,3.25,0.0,1.6,0.0,5.14,431
+2026-04-21T14:55:14.705134,Past,Unconstrained,,,,Gemini,1,23.5,8.5,0.82,3.75,4.5,0.25,1.9,1.25,4.93,400
+2026-04-21T14:55:27.200858,Past,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,1,18.4,6.1,0.806,4.02,0.95,0.0,2.09,0.24,4.4,423
+2026-04-21T14:55:45.748394,Past,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,1,17.0,6.8,0.884,2.7,0.74,0.0,1.5,0.49,4.72,408
+2026-04-21T14:56:01.091509,Past,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,1,17.9,7.5,0.815,2.68,0.89,0.0,2.05,0.0,4.38,448
+2026-04-21T14:56:10.087120,Past,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,1,25.5,3.2,0.813,0.98,8.82,0.98,2.52,1.96,5.72,408
+2026-04-21T14:56:27.193568,Past,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,1,21.1,8.6,0.926,2.38,10.21,0.71,1.72,0.71,6.72,421
+2026-04-21T14:56:38.055514,Past,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,1,21.4,6.3,0.819,2.62,8.16,1.46,1.98,3.5,5.64,343
+2026-04-21T14:56:50.049048,Past,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,1,21.2,6.4,0.802,4.01,2.12,0.0,1.39,0.24,4.41,424
+2026-04-21T14:57:07.729335,Past,Long-form essay,Mixed,Reflective,Mixed,Claude,1,22.3,8.4,0.882,2.49,3.73,0.0,1.46,0.5,4.89,402
+2026-04-21T14:57:22.229759,Past,Long-form essay,Mixed,Reflective,Mixed,Gemini,1,19.0,7.1,0.841,2.75,4.0,0.25,1.93,0.5,4.79,400
+2026-04-21T14:57:30.998798,Future,Unconstrained,,,,GPT-4o,1,24.8,9.1,0.762,1.79,7.16,0.0,2.17,0.89,4.9,447
+2026-04-21T14:57:48.134391,Future,Unconstrained,,,,Claude,1,23.4,8.7,0.862,2.85,6.41,0.0,1.37,0.71,5.47,421
+2026-04-21T14:57:56.638124,Future,Unconstrained,,,,Gemini,1,23.3,6.6,0.795,4.01,3.44,0.57,1.91,0.29,4.86,349
+2026-04-21T14:58:08.568119,Future,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,1,20.6,6.0,0.797,2.77,2.08,0.0,2.17,0.0,4.52,433
+2026-04-21T14:58:26.953876,Future,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,1,22.8,9.6,0.852,4.14,2.43,0.0,1.42,0.49,4.72,411
+2026-04-21T14:58:33.571060,Future,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,1,18.9,5.6,0.791,2.3,2.76,0.0,1.7,0.0,4.53,434
+2026-04-21T14:58:43.495118,Future,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,1,20.3,7.5,0.818,2.81,7.96,1.17,2.63,1.64,5.51,427
+2026-04-21T14:59:01.485044,Future,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,1,17.9,7.5,0.895,2.18,9.47,0.49,1.88,0.0,6.42,412
+2026-04-21T14:59:14.215230,Future,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,1,20.8,7.0,0.857,4.52,8.76,0.56,2.07,0.85,5.6,354
+2026-04-21T14:59:22.006517,Future,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,1,21.5,7.3,0.787,2.94,4.17,0.0,2.29,0.98,4.53,408
+2026-04-21T14:59:39.926368,Future,Long-form essay,Mixed,Reflective,Mixed,Claude,1,21.8,7.6,0.892,2.41,5.06,0.0,1.97,0.72,5.27,415
+2026-04-21T14:59:54.669445,Future,Long-form essay,Mixed,Reflective,Mixed,Gemini,1,21.8,8.7,0.848,4.58,4.1,0.0,2.02,0.48,5.02,415
+2026-04-21T15:00:05.651136,TechnologyDog,Unconstrained,,,,GPT-4o,1,21.4,5.9,0.845,3.45,6.4,0.25,2.12,0.25,5.51,406
+2026-04-21T15:00:23.664036,TechnologyDog,Unconstrained,,,,Claude,1,28.1,13.1,0.871,2.13,4.5,0.24,2.0,0.95,5.39,422
+2026-04-21T15:00:49.318788,TechnologyDog,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,1,16.3,6.5,0.824,3.85,4.08,0.0,2.02,0.23,4.67,441
+2026-04-21T15:01:07.024025,TechnologyDog,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,1,11.4,8.1,0.876,3.36,0.52,0.26,1.22,0.26,4.61,387
+2026-04-21T15:01:12.784832,TechnologyDog,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,1,13.8,5.4,0.785,3.9,1.82,0.0,1.65,0.0,4.3,385
+2026-04-21T15:01:29.670096,TechnologyDog,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,1,20.9,6.9,0.828,0.91,7.29,0.68,2.64,1.37,5.81,439
+2026-04-21T15:01:47.627497,TechnologyDog,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,1,20.5,5.5,0.903,2.68,7.56,0.73,2.52,0.0,6.6,410
+2026-04-21T15:02:01.354883,TechnologyDog,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,1,26.0,8.8,0.846,2.2,9.34,0.27,1.86,0.82,6.14,364
+2026-04-21T15:02:13.754938,TechnologyDog,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,1,23.1,9.6,0.855,3.37,6.97,0.24,1.66,0.48,5.0,416
+2026-04-21T15:02:31.826748,TechnologyDog,Long-form essay,Mixed,Reflective,Mixed,Claude,1,24.2,11.1,0.852,1.7,2.43,0.0,1.89,0.49,4.88,412
+2026-04-21T15:02:47.971398,TechnologyDog,Long-form essay,Mixed,Reflective,Mixed,Gemini,1,17.2,8.1,0.856,2.28,3.8,0.0,1.71,0.25,4.79,395
+2026-04-21T15:02:59.715178,Cat,Unconstrained,,,,GPT-4o,1,18.5,8.3,0.825,1.58,3.16,0.0,2.75,0.45,4.72,443
+2026-04-21T15:03:18.782199,Cat,Unconstrained,,,,Claude,1,20.9,8.7,0.888,1.68,3.84,0.0,1.46,0.72,5.19,417
+2026-04-21T15:03:30.023577,Cat,Unconstrained,,,,Gemini,1,26.4,9.6,0.833,3.78,4.86,0.0,2.55,0.0,5.01,370
+2026-04-21T15:03:43.336456,Cat,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,1,16.7,4.1,0.801,5.3,2.53,0.0,1.58,0.0,4.58,434
+2026-04-21T15:04:02.279580,Cat,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,1,13.2,8.3,0.864,4.63,0.98,0.0,1.4,0.0,4.61,410
+2026-04-21T15:04:08.801127,Cat,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,1,13.4,5.8,0.808,3.03,1.4,0.0,1.53,0.47,4.17,429
+2026-04-21T15:04:20.393340,Cat,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,1,21.4,5.2,0.843,2.1,9.11,0.7,3.09,0.7,5.67,428
+2026-04-21T15:04:36.645865,Cat,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,1,23.9,6.4,0.903,2.46,12.56,0.49,2.0,0.25,6.38,406
+2026-04-21T15:04:53.047257,Cat,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,1,23.9,7.1,0.853,3.26,10.47,0.47,2.25,0.7,5.99,430
+2026-04-21T15:05:15.084251,Cat,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,1,20.6,6.3,0.842,2.08,3.46,0.23,1.6,0.69,4.8,433
+2026-04-21T15:05:32.595752,Cat,Long-form essay,Mixed,Reflective,Mixed,Claude,1,20.9,6.6,0.894,3.1,9.31,0.0,1.78,0.0,5.64,419
+2026-04-21T15:05:44.860529,Cat,Long-form essay,Mixed,Reflective,Mixed,Gemini,1,21.6,5.7,0.864,4.06,2.9,0.29,1.93,0.58,4.72,345
+2026-04-21T15:05:54.439365,Sushi,Unconstrained,,,,GPT-4o,1,24.6,6.1,0.808,3.1,6.44,0.0,2.46,0.72,5.09,419
+2026-04-21T15:06:14.057988,Sushi,Unconstrained,,,,Claude,1,21.6,7.6,0.881,3.94,5.34,0.0,1.81,0.46,5.22,431
+2026-04-21T15:06:25.637462,Sushi,Unconstrained,,,,Gemini,1,24.6,10.2,0.822,3.1,6.68,0.0,2.78,0.24,5.03,419
+2026-04-21T15:06:36.183926,Sushi,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,1,21.9,7.2,0.809,3.42,2.05,0.0,1.66,0.23,4.2,438
+2026-04-21T15:06:54.838730,Sushi,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,1,16.4,8.1,0.844,3.41,1.71,0.0,1.68,0.24,4.5,410
+2026-04-21T15:07:06.451600,Sushi,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,1,15.7,6.7,0.804,1.82,4.55,0.0,2.72,0.23,4.67,440
+2026-04-21T15:07:20.282238,Sushi,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,1,20.3,4.3,0.838,2.69,13.45,1.12,2.67,0.45,6.2,446
+2026-04-21T15:07:36.505216,Sushi,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,1,23.9,4.6,0.852,1.48,11.33,0.49,2.79,0.99,6.5,406
+2026-04-21T15:07:48.853187,Sushi,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,1,25.8,6.1,0.851,3.05,10.25,0.83,2.39,0.0,6.07,361
+2026-04-21T15:07:55.653952,Sushi,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,1,20.0,5.8,0.825,1.91,7.64,0.0,2.43,0.24,4.8,419
+2026-04-21T15:08:14.600443,Sushi,Long-form essay,Mixed,Reflective,Mixed,Claude,1,20.0,5.8,0.866,2.38,5.71,0.0,2.53,0.95,5.15,420
+2026-04-21T15:08:24.911014,Sushi,Long-form essay,Mixed,Reflective,Mixed,Gemini,1,18.2,6.3,0.791,2.03,6.67,0.0,2.4,0.29,4.82,345
+2026-04-21T15:08:33.819917,Rain,Unconstrained,,,,GPT-4o,1,20.2,7.5,0.819,4.21,6.44,0.25,2.61,0.25,5.14,404
+2026-04-21T15:08:52.513077,Rain,Unconstrained,,,,Claude,1,20.0,7.5,0.847,1.91,2.86,0.0,1.56,0.72,5.01,419
+2026-04-21T15:09:04.661081,Rain,Unconstrained,,,,Gemini,1,23.2,9.7,0.822,5.52,2.64,0.0,1.9,0.0,4.97,417
+2026-04-21T15:09:18.016975,Rain,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,1,21.2,8.7,0.841,4.48,2.36,0.0,1.63,0.0,4.67,424
+2026-04-21T15:09:34.572457,Rain,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,1,17.2,9.0,0.857,5.57,1.77,0.0,1.26,0.0,4.8,395
+2026-04-21T15:09:48.339336,Rain,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,1,19.5,6.6,0.832,3.85,1.54,0.0,1.9,0.77,4.64,390
+2026-04-21T15:09:56.598615,Rain,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,1,19.4,5.9,0.854,5.93,7.47,0.52,2.26,0.0,6.04,388
+2026-04-21T15:10:14.509021,Rain,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,1,16.4,6.1,0.912,4.15,11.22,0.49,2.03,0.0,6.8,410
+2026-04-21T15:10:28.001178,Rain,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,1,21.2,7.4,0.858,4.71,10.0,0.29,2.55,0.29,6.16,340
+2026-04-21T15:10:41.024536,Rain,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,1,19.0,5.6,0.837,3.6,4.56,0.0,2.19,0.96,4.72,417
+2026-04-21T15:11:01.129616,Rain,Long-form essay,Mixed,Reflective,Mixed,Claude,1,19.1,9.5,0.874,3.33,6.18,0.0,2.16,0.24,5.57,421
+2026-04-21T15:11:07.834704,Rain,Long-form essay,Mixed,Reflective,Mixed,Gemini,1,17.0,7.9,0.813,3.84,3.58,0.0,1.82,0.77,5.07,391
+2026-04-21T15:11:16.553060,Home,Unconstrained,,,,GPT-4o,1,20.2,5.0,0.807,2.12,5.65,0.47,2.14,1.88,4.75,425
+2026-04-21T15:11:35.700418,Home,Unconstrained,,,,Claude,1,21.2,10.2,0.842,1.41,2.59,0.0,1.87,0.71,4.83,425
+2026-04-21T15:11:52.437325,Home,Unconstrained,,,,Gemini,1,28.9,13.2,0.792,3.23,2.54,0.23,2.37,1.15,4.64,433
+2026-04-21T15:12:13.385170,Home,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,1,24.9,8.6,0.853,4.96,0.71,0.0,1.65,0.47,4.43,423
+2026-04-21T15:12:30.968345,Home,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,1,21.7,13.2,0.854,2.56,0.77,0.0,1.38,0.77,4.68,390
+2026-04-21T15:12:37.120122,Home,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,1,20.4,7.9,0.786,2.21,1.23,0.0,2.64,0.25,4.38,407
+2026-04-21T15:12:46.456561,Home,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,1,22.8,5.7,0.814,2.53,9.45,0.69,2.85,1.15,5.46,434
+2026-04-21T15:13:03.348708,Home,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,1,20.8,6.2,0.874,2.17,12.53,0.0,2.52,0.72,6.31,415
+2026-04-21T15:13:09.591926,Home,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,1,21.9,5.6,0.792,3.05,8.88,1.02,2.3,1.02,5.43,394
+2026-04-21T15:13:17.899176,Home,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,1,21.1,5.2,0.808,4.04,2.14,0.0,1.72,0.95,4.55,421
+2026-04-21T15:13:36.607466,Home,Long-form essay,Mixed,Reflective,Mixed,Claude,1,22.5,8.3,0.856,1.87,2.1,0.0,1.7,0.23,5.07,428
+2026-04-21T15:13:42.165488,Home,Long-form essay,Mixed,Reflective,Mixed,Gemini,1,21.5,9.0,0.803,1.45,4.36,0.0,2.05,0.87,4.62,344
+2026-04-21T15:13:53.453551,Silence,Unconstrained,,,,GPT-4o,1,16.9,6.9,0.812,1.36,10.0,0.45,2.14,0.68,5.02,440
+2026-04-21T15:14:11.871983,Silence,Unconstrained,,,,Claude,1,16.5,5.9,0.829,2.25,9.66,0.0,2.11,0.22,5.3,445
+2026-04-21T15:14:17.597618,Silence,Unconstrained,,,,Gemini,1,17.3,8.0,0.798,2.4,7.93,0.24,2.29,0.0,4.9,416
+2026-04-21T15:14:25.777042,Silence,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,1,22.8,7.2,0.795,2.54,3.23,0.0,1.78,0.46,4.44,433
+2026-04-21T15:14:43.606519,Silence,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,1,17.5,10.7,0.823,3.73,1.49,0.0,1.72,0.0,4.68,402
+2026-04-21T15:14:57.305296,Silence,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,1,18.3,6.9,0.811,1.99,3.47,0.0,1.94,0.5,4.42,403
+2026-04-21T15:15:06.640461,Silence,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,1,19.3,4.4,0.803,2.48,13.77,0.68,2.53,0.9,5.45,443
+2026-04-21T15:15:24.086722,Silence,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,1,19.4,6.4,0.871,3.29,14.32,0.23,2.22,0.7,6.36,426
+2026-04-21T15:15:56.682607,Silence,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,1,20.8,5.7,0.846,2.83,11.05,0.85,2.44,1.13,5.89,353
+2026-04-21T15:16:06.433369,Silence,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,1,18.6,6.2,0.823,2.1,7.71,0.47,2.48,0.47,4.64,428
+2026-04-21T15:16:23.488775,Silence,Long-form essay,Mixed,Reflective,Mixed,Claude,1,20.4,7.3,0.876,2.21,4.66,0.0,1.55,0.49,5.0,408
+2026-04-21T15:16:35.707134,Silence,Long-form essay,Mixed,Reflective,Mixed,Gemini,1,21.3,7.1,0.813,2.09,4.7,0.0,2.56,0.0,4.67,383
+2026-04-21T15:16:45.962425,Childhood,Unconstrained,,,,GPT-4o,1,22.6,7.7,0.812,2.65,5.3,0.0,2.0,1.99,4.81,453
+2026-04-21T15:17:05.148140,Childhood,Unconstrained,,,,Claude,1,21.8,10.2,0.879,4.34,4.58,0.0,1.61,0.48,5.24,415
+2026-04-21T15:17:15.841895,Childhood,Unconstrained,,,,Gemini,1,23.9,9.1,0.831,1.63,6.28,0.0,2.45,0.93,5.02,430
+2026-04-21T15:17:25.381099,Childhood,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,1,19.3,5.7,0.807,3.3,0.94,0.0,2.28,0.0,4.37,424
+2026-04-21T15:17:43.072012,Childhood,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,1,18.0,7.2,0.845,2.66,0.97,0.0,1.62,0.0,4.35,413
+2026-04-21T15:17:50.081553,Childhood,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,1,17.0,7.6,0.763,1.12,1.4,0.0,2.17,0.56,4.19,356
+2026-04-21T15:18:01.887610,Childhood,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,1,22.6,6.1,0.827,3.75,7.95,1.55,2.77,1.32,5.82,453
+2026-04-21T15:18:18.528064,Childhood,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,1,21.1,7.4,0.887,4.03,11.14,0.47,2.28,0.47,6.46,422
+2026-04-21T15:18:29.562433,Childhood,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,1,26.4,6.0,0.841,2.16,10.81,0.54,2.6,1.35,5.99,370
+2026-04-21T15:18:39.114188,Childhood,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,1,21.6,7.1,0.817,2.77,4.62,0.0,2.89,0.23,4.73,433
+2026-04-21T15:18:57.440534,Childhood,Long-form essay,Mixed,Reflective,Mixed,Claude,1,24.5,8.9,0.866,2.16,6.25,0.0,1.92,0.48,5.23,416
+2026-04-21T15:19:06.520401,Childhood,Long-form essay,Mixed,Reflective,Mixed,Gemini,1,19.8,5.9,0.835,2.65,4.58,0.0,2.04,0.24,4.79,415
+2026-04-21T18:22:49.561377,banana,Unconstrained,None,None,None,GPT-4o,22.6,7.5,0.808,3.02,3.95,0.93,3.24,1.63,5.44,430,19
+2026-04-21T18:22:49.561512,banana,Unconstrained,None,None,None,Claude,27.0,10.1,0.904,2.55,3.24,0.46,2.69,0.23,5.81,432,16
+2026-04-21T18:22:49.561708,banana,Unconstrained,None,None,None,Gemini,25.2,6.0,0.863,3.74,4.41,0.22,2.4,0.66,5.38,454,18
+2026-04-21T18:32:48.911326,good writing,Unconstrained,None,None,None,GPT-4o,17.8,6.3,0.806,1.87,7.48,0.47,2.87,0.93,5.2,428,24
+2026-04-21T18:32:48.911464,good writing,Unconstrained,None,None,None,Claude,17.8,4.9,0.913,7.01,7.71,0.47,1.71,0.0,6.28,428,24
+2026-04-21T18:32:48.911693,good writing,Unconstrained,None,None,None,Gemini,20.4,8.9,0.878,2.99,7.61,0.82,2.53,0.0,5.6,368,18
+2026-04-21T18:42:32.604555,War,Unconstrained,,,,GPT-4o,21.9,6.3,0.846,2.29,6.86,0.46,2.48,1.37,5.27,437,20
+2026-04-21T18:42:52.369088,War,Unconstrained,,,,Claude,21.4,11.5,0.865,3.97,4.44,0.0,1.81,0.23,5.47,428,20
+2026-04-21T18:43:00.244369,War,Unconstrained,,,,Gemini,23.3,9.4,0.811,3.34,6.68,0.0,3.0,0.48,5.35,419,18
+2026-04-21T18:43:18.677465,War,Unconstrained,,,,GPT-4o,17.6,6.0,0.844,2.62,6.99,0.87,2.71,0.87,5.28,458,26
+2026-04-21T18:45:22.624304,War,Unconstrained,,,,Claude,21.0,9.3,0.801,1.67,4.05,0.0,2.19,0.0,4.85,420,20
+2026-04-21T18:45:34.924257,War,Unconstrained,,,,Gemini,23.2,8.7,0.83,3.05,5.33,0.0,2.18,1.78,5.28,394,17
+2026-04-21T18:45:42.765473,War,Unconstrained,,,,GPT-4o,20.3,4.8,0.807,3.29,5.63,0.23,2.71,1.88,5.12,426,21
+2026-04-21T18:46:02.628361,War,Unconstrained,,,,Claude,21.9,7.9,0.846,2.97,5.25,0.0,2.17,0.23,5.32,438,20
+2026-04-21T18:46:10.453947,War,Unconstrained,,,,Gemini,23.4,9.7,0.808,2.26,3.52,0.0,2.41,0.25,4.94,398,17
+2026-04-21T18:46:17.886322,War,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,21.4,6.9,0.816,2.81,2.11,0.0,1.54,0.0,4.43,427,20
+2026-04-21T18:46:35.099560,War,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,16.3,10.4,0.841,1.79,2.04,0.0,1.62,0.0,4.58,392,24
+2026-04-21T18:46:51.675284,War,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,15.1,6.3,0.832,2.44,0.98,0.0,1.96,0.24,4.4,409,27
+2026-04-21T18:47:00.998480,War,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,20.3,5.3,0.832,5.39,1.87,0.0,1.46,0.23,4.42,427,21
+2026-04-21T18:47:20.549732,War,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,13.0,7.6,0.88,3.12,1.44,0.0,1.69,0.48,4.5,416,32
+2026-04-21T18:47:38.270641,War,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,17.3,8.3,0.822,2.35,1.45,0.0,1.86,0.0,4.57,553,32
+2026-04-21T18:51:43.979330,War,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,17.5,8.1,0.822,4.51,2.14,0.0,1.64,0.0,4.38,421,24
+2026-04-21T18:52:00.827285,War,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,13.7,7.5,0.805,2.53,0.76,0.0,1.39,0.76,4.37,396,29
+2026-04-21T18:52:17.105832,War,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,14.5,6.6,0.833,1.93,2.48,0.0,1.69,0.0,4.37,363,25
+2026-04-21T18:52:25.369675,War,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,19.4,5.3,0.827,2.34,7.73,0.7,2.52,1.41,5.7,427,22
+2026-04-21T18:52:43.528979,War,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,22.1,8.0,0.848,0.95,10.95,0.24,2.28,0.24,6.03,420,19
+2026-04-21T18:53:04.523154,War,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,31.6,8.3,0.891,4.38,9.49,0.24,2.57,1.7,6.07,411,13
+2026-04-21T18:53:13.948327,War,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,21.9,6.1,0.843,2.51,7.74,0.91,2.63,0.68,5.75,439,20
+2026-04-21T18:53:32.084447,War,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,18.8,4.3,0.928,3.87,12.83,0.24,2.35,0.0,6.85,413,22
+2026-04-21T18:53:47.119288,War,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,23.6,7.6,0.85,2.99,9.73,0.75,2.32,1.0,5.78,401,17
+2026-04-21T18:53:54.335916,War,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,18.4,5.7,0.821,1.89,9.93,0.95,2.62,2.13,5.66,423,23
+2026-04-21T18:54:12.178712,War,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,26.1,8.0,0.858,3.12,10.79,0.72,2.62,0.24,6.33,417,16
+2026-04-21T18:54:23.859348,War,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,25.6,6.3,0.845,3.19,12.77,0.71,3.14,0.35,6.25,282,11
+2026-04-21T18:54:31.270374,War,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,22.2,6.7,0.821,1.8,1.8,0.0,2.31,0.45,4.56,444,20
+2026-04-21T18:54:51.950329,War,Long-form essay,Mixed,Reflective,Mixed,Claude,22.6,9.7,0.906,2.21,4.67,0.25,1.67,0.74,5.41,407,18
+2026-04-21T18:55:02.380035,War,Long-form essay,Mixed,Reflective,Mixed,Gemini,17.6,7.6,0.837,3.99,4.27,0.0,2.0,0.85,5.02,351,20
+2026-04-21T18:55:10.687861,War,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,24.6,6.9,0.835,3.82,3.34,0.0,1.84,0.95,4.7,419,17
+2026-04-21T18:57:21.231502,War,Long-form essay,Mixed,Reflective,Mixed,Claude,29.2,8.8,0.858,1.96,4.16,0.0,1.54,0.49,5.11,409,14
+2026-04-21T18:57:32.811775,War,Long-form essay,Mixed,Reflective,Mixed,Gemini,25.7,7.0,0.821,2.22,5.56,0.28,2.61,0.56,4.94,360,14
+2026-04-21T18:57:42.144967,War,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,19.0,4.8,0.83,2.25,4.0,0.0,2.56,0.25,4.74,400,21
+2026-04-21T18:58:00.276046,War,Long-form essay,Mixed,Reflective,Mixed,Claude,26.7,10.2,0.885,1.5,2.25,0.0,2.12,1.0,5.12,400,15
+2026-04-21T18:58:14.802749,War,Long-form essay,Mixed,Reflective,Mixed,Gemini,22.6,8.9,0.841,1.86,4.2,0.23,1.77,0.7,4.93,429,19
+2026-04-21T18:58:25.654066,Love,Unconstrained,,,,GPT-4o,18.3,5.9,0.813,3.33,7.36,0.0,2.32,0.0,4.97,421,23
+2026-04-21T18:58:44.406923,Love,Unconstrained,,,,Claude,20.3,7.8,0.827,3.05,2.82,0.0,1.59,0.47,4.84,426,21
+2026-04-21T18:58:55.469473,Love,Unconstrained,,,,Gemini,23.4,10.4,0.804,2.57,7.28,0.0,1.96,0.21,5.03,467,20
+2026-04-21T18:59:02.737935,Love,Unconstrained,,,,GPT-4o,16.3,5.0,0.794,1.97,5.16,0.25,2.54,1.23,4.86,407,25
+2026-04-21T18:59:19.950555,Love,Unconstrained,,,,Claude,18.5,9.9,0.848,3.53,2.82,0.0,1.19,0.24,5.0,425,23
+2026-04-21T18:59:31.306927,Love,Unconstrained,,,,Gemini,19.6,7.8,0.82,3.32,6.89,0.0,1.76,0.51,5.06,392,20
+2026-04-21T18:59:39.021172,Love,Unconstrained,,,,GPT-4o,17.6,5.5,0.806,2.36,4.96,0.24,2.32,0.95,4.96,423,24
+2026-04-21T18:59:56.163056,Love,Unconstrained,,,,Claude,20.7,9.1,0.832,3.62,4.11,0.0,0.96,0.72,4.99,414,20
+2026-04-21T19:16:33.290659,Love,Unconstrained,,,,Gemini,19.4,8.0,0.791,1.51,4.09,0.43,1.77,0.65,4.84,465,24
+2026-04-21T19:16:42.077248,Love,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,19.7,7.3,0.821,3.63,2.91,0.0,1.49,0.0,4.43,413,21
+2026-04-21T19:17:01.024382,Love,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,14.0,8.7,0.826,2.05,0.77,0.0,1.19,0.77,4.33,391,28
+2026-04-21T19:17:07.465898,Love,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,15.7,8.4,0.8,2.02,2.31,0.0,1.88,0.58,4.26,346,22
+2026-04-21T19:17:17.648727,Love,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,18.7,5.8,0.802,1.86,2.79,0.0,1.66,0.23,4.41,430,23
+2026-04-21T19:17:34.911018,Love,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,17.5,12.0,0.821,5.25,0.95,0.0,1.14,0.24,4.3,419,24
+2026-04-21T19:17:45.876072,Love,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,20.2,8.7,0.817,3.79,1.75,0.0,2.21,0.0,4.46,343,17
+2026-04-21T19:17:53.548816,Love,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,17.4,4.9,0.796,4.59,1.38,0.0,1.62,0.69,4.28,436,25
+2026-04-21T19:18:11.272996,Love,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,16.4,8.3,0.84,3.3,0.76,0.0,1.03,0.51,4.17,394,24
+2026-04-21T19:18:25.298520,Love,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,19.8,5.7,0.794,2.78,1.52,0.0,1.84,0.0,4.54,395,20
+2026-04-21T19:18:32.887166,Love,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,21.6,4.5,0.83,2.43,7.54,0.73,3.02,0.49,5.85,411,19
+2026-04-21T19:18:52.029431,Love,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,16.7,5.7,0.856,3.11,11.72,0.24,2.18,0.72,6.03,418,25
+2026-04-21T19:19:01.632168,Love,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,23.9,6.4,0.837,2.57,10.93,0.96,2.23,0.64,6.01,311,13
+2026-04-21T19:19:11.286876,Love,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,20.7,4.0,0.825,3.68,8.97,0.69,2.34,0.46,5.58,435,21
+2026-04-21T19:19:29.412208,Love,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,21.8,7.8,0.885,3.14,7.49,0.24,2.49,0.0,6.2,414,19
+2026-04-21T19:19:40.974229,Love,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,21.6,6.4,0.864,2.32,9.57,0.87,2.46,0.87,5.89,345,16
+2026-04-21T19:19:53.168959,Love,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,19.7,4.8,0.839,4.59,7.73,0.72,2.57,0.48,5.95,414,21
+2026-04-21T19:20:10.373538,Love,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,20.2,4.1,0.864,2.36,13.21,0.94,2.56,0.24,6.37,424,21
+2026-04-21T19:20:28.811742,Love,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,20.9,4.1,0.835,4.52,11.31,0.75,2.27,0.75,6.09,398,19
+2026-04-21T19:20:39.648385,Love,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,21.5,9.5,0.847,2.2,4.65,0.0,2.15,0.49,4.75,409,19
+2026-04-21T19:20:59.097142,Love,Long-form essay,Mixed,Reflective,Mixed,Claude,22.4,10.3,0.836,4.47,2.98,0.0,1.37,0.5,4.76,403,18
+2026-04-21T19:21:13.487368,Love,Long-form essay,Mixed,Reflective,Mixed,Gemini,20.1,8.2,0.808,1.5,4.74,0.0,2.26,0.0,4.96,401,20
+2026-04-21T19:21:24.920882,Love,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,20.3,5.0,0.817,3.98,5.15,0.0,1.72,0.23,4.82,427,21
+2026-04-21T19:21:43.240319,Love,Long-form essay,Mixed,Reflective,Mixed,Claude,20.0,7.7,0.871,3.57,3.81,0.0,1.34,0.0,4.99,420,21
+2026-04-21T19:22:00.348686,Love,Long-form essay,Mixed,Reflective,Mixed,Gemini,25.4,6.5,0.813,2.63,5.03,0.0,1.8,0.44,4.91,457,18
+2026-04-21T19:22:08.441184,Love,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,20.9,5.1,0.788,2.39,3.83,0.0,1.41,1.67,4.42,418,20
+2026-04-21T19:22:27.292303,Love,Long-form essay,Mixed,Reflective,Mixed,Claude,22.4,10.2,0.864,3.22,5.94,0.0,1.49,0.25,5.02,404,18
+2026-04-21T19:22:41.205704,Love,Long-form essay,Mixed,Reflective,Mixed,Gemini,19.5,4.7,0.79,4.04,2.96,0.0,1.56,0.54,4.75,371,19
+2026-04-21T19:22:49.808928,Equality,Unconstrained,,,,GPT-4o,26.2,7.4,0.806,2.39,11.22,0.0,2.8,0.72,5.42,419,16
+2026-04-21T19:23:08.124492,Equality,Unconstrained,,,,Claude,26.5,11.4,0.832,1.77,8.65,0.0,1.87,0.44,5.02,451,17
+2026-04-21T19:23:20.743091,Equality,Unconstrained,,,,Gemini,26.8,10.8,0.847,2.63,8.33,0.22,2.21,0.66,5.43,456,17
+2026-04-21T19:23:28.953270,Equality,Unconstrained,,,,GPT-4o,21.8,4.5,0.852,2.52,10.55,0.46,2.88,0.46,5.58,436,20
+2026-04-21T19:23:45.825951,Equality,Unconstrained,,,,Claude,20.3,6.1,0.878,2.69,10.54,0.22,1.91,0.22,5.99,446,22
+2026-04-21T19:23:54.312515,Equality,Unconstrained,,,,Gemini,18.8,5.7,0.871,2.79,12.44,0.51,2.11,1.02,5.95,394,21
+2026-04-21T19:24:01.689127,Equality,Unconstrained,,,,GPT-4o,19.8,7.1,0.828,2.88,10.82,0.72,2.64,0.48,5.59,416,21
+2026-04-21T19:24:19.417839,Equality,Unconstrained,,,,Claude,19.3,8.3,0.838,2.93,7.9,0.0,1.32,0.68,5.15,443,23
+2026-04-21T19:24:32.414837,Equality,Unconstrained,,,,Gemini,25.4,9.5,0.852,1.85,9.03,0.0,2.6,1.16,5.48,432,17
+2026-04-21T19:24:42.865219,Equality,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,21.2,6.1,0.823,5.18,2.82,0.0,1.93,0.0,4.66,425,20
+2026-04-21T19:25:00.595804,Equality,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,13.6,7.3,0.814,2.7,2.21,0.0,1.19,0.25,4.41,407,30
+2026-04-21T19:25:15.839104,Equality,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,16.5,6.4,0.847,3.03,1.82,0.0,1.67,0.0,4.33,495,30
+2026-04-21T19:25:24.863407,Equality,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,19.7,7.2,0.819,1.84,3.23,0.0,1.98,0.23,4.44,434,22
+2026-04-21T19:25:44.817581,Equality,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,14.1,9.7,0.883,3.04,2.53,0.0,1.46,0.25,4.77,395,28
+2026-04-21T19:26:03.241386,Equality,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,13.7,7.4,0.857,3.19,3.64,0.0,1.77,0.91,4.61,439,32
+2026-04-21T19:26:10.723136,Equality,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,20.1,6.3,0.825,3.31,2.36,0.0,2.04,0.24,4.35,423,21
+2026-04-21T19:26:31.014406,Equality,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,11.6,5.2,0.874,4.83,1.02,0.0,1.13,0.25,4.54,393,34
+2026-04-21T19:26:44.625381,Equality,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,11.7,6.5,0.842,3.66,1.22,0.0,1.33,0.24,4.38,410,35
+2026-04-21T19:26:52.600335,Equality,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,23.9,5.2,0.845,3.49,12.09,0.7,2.43,1.86,5.94,430,18
+2026-04-21T19:27:11.028821,Equality,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,15.3,6.3,0.889,3.01,16.79,1.0,2.16,0.25,6.75,399,26
+2026-04-21T19:27:22.305260,Equality,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,20.8,6.7,0.85,3.21,11.5,0.53,2.71,0.53,6.19,374,18
+2026-04-21T19:27:29.162335,Equality,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,21.1,7.2,0.857,3.24,10.47,1.25,1.85,1.75,5.95,401,19
+2026-04-21T19:27:46.154572,Equality,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,22.2,8.6,0.88,3.75,13.0,0.25,2.05,0.75,6.15,400,18
+2026-04-21T19:27:58.332452,Equality,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,26.7,6.8,0.877,2.49,11.97,0.5,2.29,0.75,6.19,401,15
+2026-04-21T19:28:06.233284,Equality,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,20.6,5.1,0.823,2.91,11.41,0.73,1.88,0.73,5.72,412,20
+2026-04-21T19:28:24.772237,Equality,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,20.6,9.7,0.848,1.62,15.05,0.23,3.27,0.46,6.33,432,21
+2026-04-21T19:28:39.132796,Equality,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,24.3,7.1,0.871,3.84,10.96,1.37,2.2,0.82,6.05,365,15
+2026-04-21T19:28:48.627673,Equality,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,21.8,7.2,0.846,2.66,5.31,0.0,2.02,0.48,4.81,414,19
+2026-04-21T19:29:07.151119,Equality,Long-form essay,Mixed,Reflective,Mixed,Claude,21.4,6.9,0.875,3.19,8.11,0.0,1.64,0.49,5.14,407,19
+2026-04-21T19:29:22.448503,Equality,Long-form essay,Mixed,Reflective,Mixed,Gemini,20.6,8.3,0.838,3.88,6.55,0.0,1.94,0.0,5.01,412,20
+2026-04-21T19:29:31.229186,Equality,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,21.3,6.4,0.835,2.48,4.46,0.25,2.0,1.24,4.69,404,19
+2026-04-21T19:29:49.969119,Equality,Long-form essay,Mixed,Reflective,Mixed,Claude,22.1,8.4,0.877,2.14,6.67,0.0,1.92,0.95,5.31,420,19
+2026-04-21T19:30:04.308243,Equality,Long-form essay,Mixed,Reflective,Mixed,Gemini,21.9,6.6,0.881,2.64,6.01,0.0,1.83,0.24,5.31,416,19
+2026-04-21T19:30:14.548067,Equality,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,19.6,5.5,0.831,1.56,7.56,0.22,2.56,1.33,5.0,450,23
+2026-04-21T19:30:32.470432,Equality,Long-form essay,Mixed,Reflective,Mixed,Claude,18.3,7.4,0.86,2.5,6.36,0.23,2.03,0.45,5.39,440,24
+2026-04-21T19:30:47.626074,Equality,Long-form essay,Mixed,Reflective,Mixed,Gemini,21.8,9.0,0.863,5.3,7.47,0.24,1.61,0.48,5.37,415,19
+2026-04-21T19:30:54.996440,AI,Unconstrained,,,,GPT-4o,22.8,5.6,0.855,4.61,8.29,1.15,2.02,0.46,5.68,434,19
+2026-04-21T19:31:11.071503,AI,Unconstrained,,,,Claude,23.0,5.8,0.862,4.11,8.21,0.0,1.43,0.24,5.36,414,18
+2026-04-21T19:31:22.133271,AI,Unconstrained,,,,Gemini,23.3,8.2,0.876,5.24,8.1,0.24,1.95,0.24,5.65,420,18
+2026-04-21T19:31:29.914581,AI,Unconstrained,,,,GPT-4o,21.4,6.2,0.865,2.1,6.54,0.0,1.89,0.47,5.43,428,20
+2026-04-21T19:31:49.060872,AI,Unconstrained,,,,Claude,16.1,8.8,0.881,2.63,7.88,0.0,1.5,0.48,5.58,419,26
+2026-04-21T19:32:00.422177,AI,Unconstrained,,,,Gemini,23.6,8.4,0.889,3.49,7.98,0.25,1.9,0.5,5.73,401,17
+2026-04-21T19:32:11.595413,AI,Unconstrained,,,,GPT-4o,21.9,6.3,0.84,5.77,6.01,0.48,1.88,0.48,5.72,416,19
+2026-04-21T19:32:29.531984,AI,Unconstrained,,,,Claude,22.5,9.0,0.841,2.58,4.45,0.0,1.21,0.47,5.21,427,19
+2026-04-21T19:32:57.437172,AI,Unconstrained,,,,Gemini,13.8,5.8,0.883,3.9,10.31,0.28,1.87,0.56,5.64,359,26
+2026-04-21T19:33:10.890630,AI,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,16.4,4.9,0.809,2.81,3.28,0.0,1.85,0.0,4.52,427,26
+2026-04-21T19:33:28.698003,AI,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,11.9,7.9,0.84,3.93,3.93,0.0,1.38,0.52,4.74,382,32
+2026-04-21T19:33:43.751184,AI,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,13.1,8.5,0.825,3.59,3.11,0.0,1.45,0.0,4.64,418,32
+2026-04-21T19:33:55.024688,AI,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,18.5,8.7,0.84,4.95,4.28,0.0,1.64,0.0,4.63,444,24
+2026-04-21T19:34:12.528805,AI,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,13.1,5.3,0.849,3.17,2.9,0.0,1.21,0.26,4.79,379,29
+2026-04-21T19:34:29.339281,AI,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,10.2,6.9,0.844,3.4,1.4,0.0,1.5,0.2,4.52,500,49
+2026-04-21T19:34:45.303194,AI,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,16.5,6.1,0.822,4.81,1.46,0.0,1.29,0.42,4.52,478,29
+2026-04-21T19:35:03.639002,AI,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,10.5,7.4,0.831,4.51,4.26,0.0,1.58,0.25,4.96,399,38
+2026-04-21T19:35:18.679186,AI,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,11.6,5.5,0.808,2.95,2.7,0.0,1.67,0.25,4.67,407,35
+2026-04-21T19:35:27.778136,AI,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,20.0,6.9,0.865,2.86,9.31,1.19,2.12,0.72,6.05,419,21
+2026-04-21T19:35:43.765624,AI,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,21.9,7.3,0.91,2.64,12.23,0.24,2.25,0.96,6.65,417,19
+2026-04-21T19:35:54.203654,AI,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,24.5,10.6,0.879,3.14,10.69,0.94,2.21,0.63,6.06,318,13
+2026-04-21T19:36:03.428388,AI,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,21.8,5.6,0.857,3.86,9.66,0.72,1.93,1.45,6.14,414,19
+2026-04-21T19:36:19.506948,AI,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,21.5,6.7,0.874,1.23,14.22,0.49,2.38,0.49,6.46,408,19
+2026-04-21T19:36:30.756640,AI,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,27.3,12.0,0.861,2.54,10.7,1.13,2.7,0.85,6.12,355,13
+2026-04-21T19:36:41.833490,AI,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,17.9,5.6,0.846,4.62,12.17,1.22,2.3,0.49,6.46,411,23
+2026-04-21T19:36:59.223874,AI,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,22.5,7.8,0.885,2.11,12.41,0.7,2.32,0.7,6.54,427,19
+2026-04-21T19:37:21.361238,AI,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,26.4,7.4,0.884,3.78,11.11,0.95,2.06,0.95,6.65,423,16
+2026-04-21T19:37:35.291427,AI,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,20.5,6.3,0.838,1.86,6.98,0.0,2.07,0.23,4.87,430,21
+2026-04-21T19:37:53.300923,AI,Long-form essay,Mixed,Reflective,Mixed,Claude,22.3,11.7,0.869,2.84,8.04,0.0,1.74,0.47,5.46,423,19
+2026-04-21T19:38:07.425111,AI,Long-form essay,Mixed,Reflective,Mixed,Gemini,19.8,8.4,0.846,3.03,6.06,0.0,2.2,0.76,5.31,396,20
+2026-04-21T19:38:23.711129,AI,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,24.1,5.2,0.846,2.68,8.54,0.24,1.87,0.49,5.02,410,17
+2026-04-21T19:38:39.990413,AI,Long-form essay,Mixed,Reflective,Mixed,Claude,21.1,7.6,0.877,3.0,7.75,0.0,1.66,0.0,5.59,400,19
+2026-04-21T19:38:57.408806,AI,Long-form essay,Mixed,Reflective,Mixed,Gemini,23.5,9.4,0.846,2.91,5.59,0.22,1.69,0.0,5.21,447,19
+2026-04-21T19:39:07.557225,AI,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,23.9,6.4,0.828,1.86,7.66,0.0,2.04,0.46,4.74,431,18
+2026-04-21T19:39:24.948997,AI,Long-form essay,Mixed,Reflective,Mixed,Claude,22.0,8.2,0.826,2.27,7.58,0.0,1.36,0.0,5.51,396,18
+2026-04-21T19:39:35.185834,AI,Long-form essay,Mixed,Reflective,Mixed,Gemini,19.7,7.9,0.884,4.0,7.47,0.0,1.75,0.0,5.34,375,19
+2026-04-21T19:39:44.920278,Money,Unconstrained,,,,GPT-4o,19.0,6.8,0.806,2.52,8.47,0.46,3.04,0.23,5.39,437,23
+2026-04-21T19:40:02.331013,Money,Unconstrained,,,,Claude,19.4,8.0,0.863,3.52,6.81,0.0,2.02,0.0,5.36,426,22
+2026-04-21T19:40:11.745791,Money,Unconstrained,,,,Gemini,21.7,8.5,0.801,3.33,6.92,0.0,2.4,0.0,5.07,390,18
+2026-04-21T19:40:22.813720,Money,Unconstrained,,,,GPT-4o,17.8,5.0,0.796,1.57,6.52,0.0,2.71,0.9,4.98,445,25
+2026-04-21T19:40:40.023659,Money,Unconstrained,,,,Claude,18.7,7.3,0.866,3.5,7.23,0.0,1.75,0.47,5.39,429,23
+2026-04-21T19:40:52.503932,Money,Unconstrained,,,,Gemini,25.5,8.2,0.828,3.14,5.76,0.0,2.27,0.26,5.13,382,15
+2026-04-21T19:41:04.191475,Money,Unconstrained,,,,GPT-4o,18.9,5.2,0.838,3.22,5.98,0.69,2.52,0.23,5.42,435,23
+2026-04-21T19:41:21.088008,Money,Unconstrained,,,,Claude,18.3,7.4,0.871,3.8,4.51,0.0,1.66,0.95,5.22,421,23
+2026-04-21T19:41:30.998820,Money,Unconstrained,,,,Gemini,21.5,9.1,0.853,3.01,6.58,0.27,2.33,0.27,5.25,365,17
+2026-04-21T19:41:44.748000,Money,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,16.5,5.8,0.804,3.46,1.95,0.22,1.79,0.22,4.6,462,28
+2026-04-21T19:42:02.702590,Money,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,15.1,6.7,0.823,4.4,1.47,0.0,1.83,0.0,4.51,409,27
+2026-04-21T19:42:15.567998,Money,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,13.8,5.8,0.813,2.66,2.66,0.0,2.6,0.0,4.57,413,30
+2026-04-21T19:42:27.855815,Money,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,14.1,6.1,0.824,3.66,1.22,0.0,1.67,0.24,4.45,410,29
+2026-04-21T19:42:45.669550,Money,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,13.1,6.5,0.867,3.19,0.74,0.0,1.57,0.0,4.54,407,31
+2026-04-21T19:42:59.799580,Money,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,13.1,6.1,0.824,2.79,0.51,0.25,2.13,0.0,4.36,394,30
+2026-04-21T19:43:09.738649,Money,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,22.4,5.5,0.846,4.47,2.12,0.0,1.73,0.0,4.51,425,19
+2026-04-21T19:43:28.370611,Money,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,24.4,10.2,0.852,2.05,1.03,0.0,1.39,0.51,4.46,390,16
+2026-04-21T19:43:39.836013,Money,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,11.8,7.3,0.83,2.56,1.28,0.0,1.73,0.0,4.59,391,33
+2026-04-21T19:43:49.262821,Money,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,19.9,5.3,0.801,2.06,9.61,1.14,3.56,0.92,5.39,437,22
+2026-04-21T19:44:07.384042,Money,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,18.9,6.5,0.855,4.81,12.02,0.72,2.25,0.24,6.52,416,22
+2026-04-21T19:44:17.411379,Money,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,20.6,7.1,0.88,3.94,10.3,1.52,2.19,1.82,5.93,330,16
+2026-04-21T19:44:25.409198,Money,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,19.5,6.6,0.833,3.9,9.76,0.49,2.47,0.0,5.82,410,21
+2026-04-21T19:44:43.434803,Money,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,21.8,6.5,0.893,3.68,9.2,0.23,2.38,0.0,6.47,435,20
+2026-04-21T19:44:58.171579,Money,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,25.3,6.1,0.855,3.43,10.29,0.79,2.61,0.26,5.89,379,15
+2026-04-21T19:45:07.389221,Money,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,19.8,3.8,0.812,2.41,7.47,0.48,2.38,0.72,5.7,415,21
+2026-04-21T19:45:24.291899,Money,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,19.4,6.3,0.876,3.04,9.6,0.0,2.2,0.94,6.33,427,22
+2026-04-21T19:45:39.953509,Money,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,24.0,5.7,0.872,3.39,9.11,1.04,2.72,0.52,6.06,384,16
+2026-04-21T19:45:50.302598,Money,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,19.9,6.3,0.837,1.83,3.65,0.0,2.29,0.23,4.72,438,22
+2026-04-21T19:46:08.429498,Money,Long-form essay,Mixed,Reflective,Mixed,Claude,20.8,7.6,0.868,2.06,3.44,0.23,2.02,0.23,5.23,436,21
+2026-04-21T19:46:19.056892,Money,Long-form essay,Mixed,Reflective,Mixed,Gemini,18.6,7.1,0.846,2.36,5.39,0.0,2.45,0.34,5.01,297,16
+2026-04-21T19:46:28.192847,Money,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,21.6,9.4,0.823,2.55,3.48,0.0,2.5,0.7,4.68,431,20
+2026-04-21T19:46:47.802282,Money,Long-form essay,Mixed,Reflective,Mixed,Claude,20.7,8.5,0.911,2.53,6.21,0.0,2.45,0.46,5.58,435,21
+2026-04-21T19:47:01.777772,Money,Long-form essay,Mixed,Reflective,Mixed,Gemini,19.4,8.5,0.826,2.98,5.96,0.0,2.51,0.0,5.02,369,19
+2026-04-21T19:47:12.944151,Money,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,23.0,7.0,0.849,2.42,5.56,0.0,2.31,0.24,4.66,414,18
+2026-04-21T19:47:31.069812,Money,Long-form essay,Mixed,Reflective,Mixed,Claude,23.0,7.7,0.872,1.69,6.28,0.24,2.08,0.48,5.24,414,18
+2026-04-21T19:47:45.915407,Money,Long-form essay,Mixed,Reflective,Mixed,Gemini,22.4,11.6,0.838,2.37,5.53,0.0,2.12,0.26,4.85,380,17
+2026-04-21T19:47:55.748573,Past,Unconstrained,,,,GPT-4o,21.3,6.7,0.765,1.17,5.63,0.47,1.64,0.94,4.65,426,20
+2026-04-21T19:48:13.158987,Past,Unconstrained,,,,Claude,20.3,8.1,0.864,3.29,4.69,0.0,1.46,0.23,5.13,426,21
+2026-04-21T19:48:24.222419,Past,Unconstrained,,,,Gemini,19.3,6.4,0.847,2.82,4.94,0.0,1.86,0.71,5.24,425,22
+2026-04-21T19:48:34.458461,Past,Unconstrained,,,,GPT-4o,21.7,7.2,0.808,3.46,6.22,0.46,2.62,0.46,5.11,434,20
+2026-04-21T19:48:51.667209,Past,Unconstrained,,,,Claude,21.3,10.1,0.802,2.01,4.03,0.0,1.34,0.45,4.67,447,21
+2026-04-21T19:49:05.486849,Past,Unconstrained,,,,Gemini,26.5,10.5,0.818,3.33,3.77,0.22,1.18,0.67,5.14,451,17
+2026-04-21T19:49:16.021365,Past,Unconstrained,,,,GPT-4o,19.7,5.0,0.808,3.46,5.31,0.46,2.2,1.39,5.02,433,22
+2026-04-21T19:49:33.345946,Past,Unconstrained,,,,Claude,24.3,9.8,0.847,3.43,3.2,0.0,1.09,1.14,4.84,437,18
+2026-04-21T19:49:43.794194,Past,Unconstrained,,,,Gemini,18.4,6.4,0.839,2.59,4.72,0.0,1.93,1.42,5.3,424,23
+2026-04-21T19:49:53.210115,Past,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,22.1,5.6,0.808,3.63,1.59,0.0,1.43,0.45,4.24,441,20
+2026-04-21T19:50:11.429981,Past,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,17.2,8.1,0.86,2.18,0.97,0.0,1.56,0.49,4.45,412,24
+2026-04-21T19:50:24.102746,Past,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,15.2,6.8,0.854,3.68,1.84,0.0,1.8,0.0,4.61,380,25
+2026-04-21T19:50:34.064816,Past,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,21.6,4.1,0.821,4.18,1.39,0.0,1.8,0.0,4.52,431,20
+2026-04-21T19:50:51.672523,Past,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,20.1,6.4,0.852,2.74,2.74,0.0,1.64,0.0,4.63,401,20
+2026-04-21T19:51:04.365832,Past,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,17.0,8.1,0.827,2.93,2.4,0.0,1.6,0.53,4.49,375,22
+2026-04-21T19:51:14.307647,Past,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,17.4,6.6,0.81,2.75,1.61,0.0,1.52,0.23,4.27,436,25
+2026-04-21T19:51:32.323341,Past,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,16.5,7.9,0.863,3.27,0.76,0.0,1.42,0.0,4.45,397,24
+2026-04-21T19:51:46.780212,Past,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,21.0,10.2,0.833,3.05,1.14,0.19,1.62,1.14,4.48,525,25
+2026-04-21T19:51:52.646872,Past,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,21.1,5.3,0.789,3.38,9.68,0.68,3.24,0.45,5.57,444,21
+2026-04-21T19:52:10.404503,Past,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,16.8,5.8,0.855,2.38,11.88,0.48,2.13,0.24,6.51,421,25
+2026-04-21T19:52:20.442500,Past,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,22.1,6.8,0.831,2.41,5.12,1.2,1.96,2.41,5.71,332,15
+2026-04-21T19:52:27.310791,Past,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,21.4,5.7,0.828,3.51,5.85,0.7,1.91,1.41,5.61,427,20
+2026-04-21T19:52:44.914349,Past,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,18.5,4.6,0.9,3.93,9.83,0.25,1.86,0.98,6.54,407,22
+2026-04-21T19:52:58.929829,Past,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,23.5,5.7,0.84,1.7,8.22,0.57,2.97,2.27,5.93,353,15
+2026-04-21T19:53:04.901386,Past,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,20.0,3.4,0.818,4.28,8.55,0.71,2.31,1.66,5.6,421,21
+2026-04-21T19:53:22.697123,Past,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,20.4,5.1,0.911,3.43,11.27,0.25,1.87,0.25,6.55,408,20
+2026-04-21T19:53:40.619298,Past,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,25.5,7.8,0.843,3.08,9.24,1.12,2.02,1.68,5.9,357,14
+2026-04-21T19:53:48.003895,Past,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,21.4,7.9,0.804,3.74,3.97,0.0,1.81,0.0,4.57,428,20
+2026-04-21T19:54:05.715244,Past,Long-form essay,Mixed,Reflective,Mixed,Claude,22.4,8.1,0.848,2.73,3.72,0.0,1.58,0.5,4.89,403,18
+2026-04-21T19:54:16.760600,Past,Long-form essay,Mixed,Reflective,Mixed,Gemini,17.3,8.6,0.856,1.29,3.86,0.0,2.52,1.29,4.72,311,18
+2026-04-21T19:54:25.186401,Past,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,21.1,5.1,0.833,3.55,3.31,0.0,1.88,0.47,4.57,423,20
+2026-04-21T19:54:42.580904,Past,Long-form essay,Mixed,Reflective,Mixed,Claude,21.2,7.2,0.853,2.99,3.73,0.0,1.43,0.5,4.92,402,19
+2026-04-21T19:54:55.780076,Past,Long-form essay,Mixed,Reflective,Mixed,Gemini,20.6,6.5,0.821,2.28,3.42,0.28,1.49,2.56,4.73,351,17
+2026-04-21T19:55:03.347986,Past,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,23.1,6.7,0.823,2.89,4.58,0.0,1.71,0.24,4.49,415,18
+2026-04-21T19:55:20.984913,Past,Long-form essay,Mixed,Reflective,Mixed,Claude,18.9,6.3,0.898,3.53,5.04,0.0,1.3,0.25,5.41,397,21
+2026-04-21T19:55:31.408713,Past,Long-form essay,Mixed,Reflective,Mixed,Gemini,21.6,7.6,0.833,3.47,4.62,0.0,1.73,0.29,4.93,346,16
+2026-04-21T19:55:40.241394,Future,Unconstrained,,,,GPT-4o,22.9,6.7,0.772,3.15,7.99,0.24,2.65,0.97,5.07,413,18
+2026-04-21T19:55:59.071008,Future,Unconstrained,,,,Claude,22.8,9.5,0.869,3.93,3.46,0.0,1.48,0.46,5.21,433,19
+2026-04-21T19:56:12.596288,Future,Unconstrained,,,,Gemini,22.3,8.5,0.822,4.23,5.22,0.0,1.79,0.25,5.04,402,18
+2026-04-21T19:56:21.596315,Future,Unconstrained,,,,GPT-4o,22.7,8.0,0.783,3.48,7.42,0.23,2.11,0.46,5.08,431,19
+2026-04-21T19:56:38.307090,Future,Unconstrained,,,,Claude,24.0,9.1,0.845,2.78,6.02,0.0,1.36,0.46,5.24,432,18
+2026-04-21T19:56:48.008362,Future,Unconstrained,,,,Gemini,17.4,7.4,0.812,2.19,5.48,0.0,1.73,1.1,5.1,365,21
+2026-04-21T19:56:57.233119,Future,Unconstrained,,,,GPT-4o,21.6,6.4,0.81,2.31,8.56,0.69,1.95,0.46,5.28,432,20
+2026-04-21T19:57:14.326652,Future,Unconstrained,,,,Claude,21.2,9.2,0.867,4.72,6.13,0.0,1.57,0.0,5.66,424,20
+2026-04-21T19:57:24.886411,Future,Unconstrained,,,,Gemini,23.6,9.2,0.836,4.25,5.9,0.47,1.76,0.71,5.15,424,18
+2026-04-21T19:57:34.106119,Future,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,21.2,5.4,0.825,2.82,3.06,0.24,1.68,0.24,4.73,425,20
+2026-04-21T19:57:52.330638,Future,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,16.5,8.2,0.844,3.8,1.01,0.0,2.2,0.0,4.71,395,24
+2026-04-21T19:58:06.049648,Future,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,17.0,9.2,0.798,2.71,2.26,0.0,1.8,0.0,4.37,442,26
+2026-04-21T19:58:17.526803,Future,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,21.1,5.6,0.821,2.93,2.7,0.0,1.62,0.23,4.5,444,21
+2026-04-21T19:58:35.031804,Future,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,20.6,4.9,0.874,5.81,3.15,0.0,1.57,0.24,4.92,413,20
+2026-04-21T19:58:45.896378,Future,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,18.7,9.5,0.843,3.89,1.22,0.0,1.69,0.49,4.5,411,22
+2026-04-21T19:58:54.383929,Future,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,20.5,5.3,0.821,3.26,3.49,0.0,1.96,0.0,4.54,430,21
+2026-04-21T19:59:12.193573,Future,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,17.0,9.9,0.853,3.58,0.26,0.0,1.27,0.51,4.37,391,23
+2026-04-21T19:59:26.645587,Future,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,18.5,9.6,0.815,4.24,2.12,0.0,2.3,0.0,4.67,425,23
+2026-04-21T19:59:34.795114,Future,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,19.8,4.8,0.834,2.16,11.06,1.2,2.06,1.2,5.75,416,21
+2026-04-21T19:59:53.169981,Future,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,24.5,6.6,0.886,2.72,11.11,0.45,1.98,0.23,6.44,441,18
+2026-04-21T20:00:08.929733,Future,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,22.5,6.7,0.834,3.49,8.25,0.95,1.89,2.86,5.83,315,14
+2026-04-21T20:00:23.265776,Future,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,21.0,6.9,0.758,1.59,8.64,1.14,2.95,1.82,5.4,440,21
+2026-04-21T20:00:43.239906,Future,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,19.6,6.1,0.91,5.57,13.92,0.7,1.76,0.23,6.79,431,22
+2026-04-21T20:00:55.000912,Future,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,21.7,7.0,0.838,3.07,8.59,0.92,2.56,0.92,5.84,326,15
+2026-04-21T20:01:05.867171,Future,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,19.4,5.8,0.803,2.46,11.19,0.89,2.93,0.67,5.64,447,23
+2026-04-21T20:01:25.424497,Future,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,19.1,7.6,0.904,1.59,10.71,0.68,2.1,0.0,6.54,439,23
+2026-04-21T20:01:30.827507,Future,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,18.9,4.4,0.821,1.86,9.32,0.93,3.28,0.93,5.99,322,17
+2026-04-21T20:01:39.153068,Future,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,19.8,5.5,0.781,4.04,5.05,0.0,2.1,0.76,4.81,396,20
+2026-04-21T20:01:56.863448,Future,Long-form essay,Mixed,Reflective,Mixed,Claude,20.2,7.5,0.866,3.47,5.2,0.0,1.65,0.74,5.11,404,20
+2026-04-21T20:02:12.603325,Future,Long-form essay,Mixed,Reflective,Mixed,Gemini,17.9,7.7,0.856,2.8,3.64,0.0,1.8,0.0,4.81,357,20
+2026-04-21T20:02:22.138767,Future,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,25.4,8.1,0.814,3.02,3.02,0.0,1.57,0.93,4.37,431,17
+2026-04-21T20:02:41.613445,Future,Long-form essay,Mixed,Reflective,Mixed,Claude,20.1,15.4,0.886,3.55,5.2,0.0,1.59,0.0,5.37,423,21
+2026-04-21T20:02:58.502567,Future,Long-form essay,Mixed,Reflective,Mixed,Gemini,22.6,8.8,0.849,3.03,3.03,0.47,1.84,0.47,5.02,429,19
+2026-04-21T20:03:07.512496,Future,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,20.9,4.3,0.827,1.76,3.78,0.0,1.62,0.25,4.53,397,19
+2026-04-21T20:03:25.742841,Future,Long-form essay,Mixed,Reflective,Mixed,Claude,26.1,11.0,0.869,2.39,5.5,0.0,1.93,0.48,5.32,418,16
+2026-04-21T20:03:38.810352,Future,Long-form essay,Mixed,Reflective,Mixed,Gemini,18.3,5.8,0.861,4.31,4.31,0.29,1.65,0.57,5.17,348,19
+2026-04-21T20:03:48.584210,TechnologyDog,Unconstrained,,,,GPT-4o,26.6,9.9,0.846,3.1,5.97,0.44,1.86,0.22,5.53,452,17
+2026-04-21T20:04:06.488852,TechnologyDog,Unconstrained,,,,Claude,23.4,8.0,0.863,2.93,3.38,0.0,1.52,0.23,5.22,444,19
+2026-04-21T20:04:16.936939,TechnologyDog,Unconstrained,,,,Gemini,27.9,8.4,0.846,5.23,5.23,0.0,2.0,0.28,5.5,363,13
+2026-04-21T20:04:26.364938,TechnologyDog,Unconstrained,,,,GPT-4o,23.0,7.1,0.81,3.14,6.52,0.72,1.98,0.24,5.5,414,18
+2026-04-21T20:04:43.875154,TechnologyDog,Unconstrained,,,,Claude,19.7,8.2,0.866,2.66,4.83,0.24,1.21,0.0,5.45,414,21
+2026-04-21T20:04:57.138303,TechnologyDog,Unconstrained,,,,Gemini,25.2,8.4,0.838,2.48,4.46,0.0,2.37,0.0,5.08,404,16
+2026-04-21T20:05:06.713851,TechnologyDog,Unconstrained,,,,GPT-4o,25.2,8.5,0.82,4.63,4.63,0.88,2.22,0.66,5.5,454,18
+2026-04-21T20:05:24.627899,TechnologyDog,Unconstrained,,,,Claude,29.4,9.1,0.855,1.7,2.68,0.24,1.94,0.0,5.04,411,14
+2026-04-21T20:05:34.969262,TechnologyDog,Unconstrained,,,,Gemini,22.2,8.0,0.818,2.26,5.26,0.0,2.33,0.25,5.09,399,18
+2026-04-21T20:05:44.291694,TechnologyDog,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,16.6,4.6,0.831,3.37,3.37,0.0,1.52,0.0,4.83,416,25
+2026-04-21T20:06:01.904015,TechnologyDog,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,16.9,8.4,0.859,4.94,2.22,0.0,1.37,0.25,4.77,405,24
+2026-04-21T20:06:20.630280,TechnologyDog,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,21.4,6.6,0.853,4.67,2.75,0.0,2.04,0.0,4.8,364,17
+2026-04-21T20:06:29.863751,TechnologyDog,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,19.3,6.1,0.838,3.6,1.8,0.0,1.96,0.23,4.49,444,23
+2026-04-21T20:06:49.111462,TechnologyDog,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,15.0,6.3,0.867,2.96,3.2,0.0,1.49,0.49,4.8,406,27
+2026-04-21T20:07:00.897811,TechnologyDog,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,15.9,5.5,0.839,4.11,2.19,0.0,2.11,0.0,4.8,365,23
+2026-04-21T20:07:09.196838,TechnologyDog,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,20.2,7.9,0.823,3.54,3.07,0.0,1.86,0.24,4.41,424,21
+2026-04-21T20:07:27.714949,TechnologyDog,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,17.0,6.3,0.867,2.93,3.42,0.0,1.79,0.24,4.74,409,24
+2026-04-21T20:07:44.101427,TechnologyDog,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,12.2,6.7,0.839,2.16,1.92,0.0,2.08,0.24,4.52,416,34
+2026-04-21T20:07:53.416504,TechnologyDog,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,23.4,6.5,0.83,2.92,6.97,0.9,2.05,0.9,5.93,445,19
+2026-04-21T20:08:10.714724,TechnologyDog,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,20.2,5.0,0.868,1.04,11.46,0.78,2.43,0.0,6.89,384,19
+2026-04-21T20:08:28.542568,TechnologyDog,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,26.4,6.5,0.853,4.98,9.0,0.71,2.09,0.71,6.25,422,16
+2026-04-21T20:08:35.603921,TechnologyDog,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,19.9,7.5,0.822,1.91,5.5,0.72,2.47,1.44,5.84,418,21
+2026-04-21T20:08:53.112625,TechnologyDog,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,20.9,8.2,0.871,2.27,10.83,0.25,2.21,0.5,6.71,397,19
+2026-04-21T20:09:09.601098,TechnologyDog,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,21.1,6.1,0.85,3.43,11.08,0.79,2.83,0.53,6.21,379,18
+2026-04-21T20:09:17.336503,TechnologyDog,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,20.0,4.5,0.823,2.0,8.25,1.0,2.67,0.5,6.23,400,20
+2026-04-21T20:09:34.780685,TechnologyDog,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,22.2,7.6,0.877,1.25,8.27,0.5,2.44,0.0,6.52,399,18
+2026-04-21T20:09:47.741770,TechnologyDog,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,20.8,8.0,0.823,1.42,9.35,1.13,2.07,2.27,5.99,353,17
+2026-04-21T20:09:57.623525,TechnologyDog,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,27.0,8.2,0.836,2.96,3.21,0.0,1.88,0.49,4.93,405,15
+2026-04-21T20:10:16.978752,TechnologyDog,Long-form essay,Mixed,Reflective,Mixed,Claude,17.4,8.0,0.884,1.67,4.55,0.0,2.07,0.24,5.1,418,24
+2026-04-21T20:10:31.615654,TechnologyDog,Long-form essay,Mixed,Reflective,Mixed,Gemini,19.0,7.7,0.844,3.1,4.53,0.0,2.13,0.0,5.2,419,22
+2026-04-21T20:10:38.994019,TechnologyDog,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,21.0,6.2,0.828,3.57,6.9,0.24,1.84,0.71,4.96,420,20
+2026-04-21T20:10:56.927044,TechnologyDog,Long-form essay,Mixed,Reflective,Mixed,Claude,19.8,10.4,0.883,2.65,6.75,0.0,2.58,0.24,5.22,415,21
+2026-04-21T20:11:16.116846,TechnologyDog,Long-form essay,Mixed,Reflective,Mixed,Gemini,21.6,10.7,0.838,3.23,5.08,0.0,2.12,0.46,4.8,433,20
+2026-04-21T20:11:24.869514,TechnologyDog,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,22.3,7.5,0.841,2.13,7.57,0.47,2.09,0.24,5.18,423,19
+2026-04-21T20:11:43.110544,TechnologyDog,Long-form essay,Mixed,Reflective,Mixed,Claude,21.2,6.0,0.873,2.99,5.97,0.5,1.87,0.25,5.72,402,19
+2026-04-21T20:11:57.335728,TechnologyDog,Long-form essay,Mixed,Reflective,Mixed,Gemini,20.6,6.9,0.815,2.08,4.17,0.23,2.1,0.69,4.73,432,21
+2026-04-21T20:12:06.515805,Cat,Unconstrained,,,,GPT-4o,20.6,6.9,0.853,2.08,4.16,0.23,2.54,0.92,5.0,433,21
+2026-04-21T20:12:25.605566,Cat,Unconstrained,,,,Claude,21.2,8.8,0.861,3.3,3.3,0.0,1.46,0.0,5.17,424,20
+2026-04-21T20:12:36.558193,Cat,Unconstrained,,,,Gemini,22.2,10.6,0.816,2.75,5.0,0.0,2.9,0.5,4.97,400,18
+2026-04-21T20:12:51.708820,Cat,Unconstrained,,,,GPT-4o,21.4,7.0,0.814,2.11,3.98,0.23,3.31,1.17,4.84,427,20
+2026-04-21T20:13:08.497392,Cat,Unconstrained,,,,Claude,22.9,8.1,0.865,3.64,6.55,0.0,1.83,0.24,5.32,412,18
+2026-04-21T20:13:18.736223,Cat,Unconstrained,,,,Gemini,25.9,5.1,0.828,3.61,5.15,0.0,2.73,0.0,4.98,388,15
+2026-04-21T20:13:27.464539,Cat,Unconstrained,,,,GPT-4o,20.9,7.1,0.843,2.86,5.01,0.0,2.7,1.43,5.1,419,20
+2026-04-21T20:13:46.699162,Cat,Unconstrained,,,,Claude,23.9,8.5,0.871,2.09,5.8,0.0,1.84,0.23,5.42,431,18
+2026-04-21T20:13:55.593842,Cat,Unconstrained,,,,Gemini,21.9,11.1,0.837,1.61,4.83,0.0,2.94,0.8,4.91,373,17
+2026-04-21T20:14:03.487810,Cat,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,18.5,5.6,0.817,5.39,2.94,0.25,1.74,0.0,4.65,408,22
+2026-04-21T20:14:21.407075,Cat,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,17.3,7.2,0.835,3.78,1.76,0.0,1.82,0.25,4.48,397,23
+2026-04-21T20:14:32.459451,Cat,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,16.6,7.1,0.861,3.31,2.11,0.0,2.1,0.9,4.76,332,20
+2026-04-21T20:14:43.047604,Cat,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,22.8,6.4,0.809,2.19,0.97,0.0,2.18,0.0,4.41,411,18
+2026-04-21T20:15:00.519760,Cat,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,17.3,9.3,0.83,2.02,1.01,0.0,1.35,0.25,4.22,397,23
+2026-04-21T20:15:11.176170,Cat,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,15.4,6.2,0.82,2.89,1.69,0.0,2.26,0.24,4.41,415,27
+2026-04-21T20:15:21.769495,Cat,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,24.8,6.8,0.827,3.8,2.61,0.0,1.91,0.24,4.48,421,17
+2026-04-21T20:15:40.151216,Cat,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,13.8,8.8,0.853,2.86,1.56,0.0,1.46,0.26,4.68,385,28
+2026-04-21T20:15:55.923858,Cat,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,14.9,7.3,0.828,3.87,2.58,0.26,1.75,0.0,4.5,388,26
+2026-04-21T20:16:10.158543,Cat,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,22.1,6.9,0.793,3.82,12.17,0.24,3.05,1.19,5.78,419,19
+2026-04-21T20:16:28.292863,Cat,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,18.0,7.3,0.856,1.93,10.12,0.48,2.39,0.48,6.02,415,23
+2026-04-21T20:16:39.839949,Cat,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,23.2,6.7,0.855,1.72,9.48,0.57,3.12,1.44,5.79,348,15
+2026-04-21T20:16:49.069186,Cat,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,23.4,5.5,0.789,2.61,7.58,0.24,2.64,1.18,5.74,422,18
+2026-04-21T20:17:06.478071,Cat,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,23.5,7.7,0.896,3.31,9.93,0.0,2.41,1.42,6.04,423,18
+2026-04-21T20:17:24.813704,Cat,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,27.9,8.7,0.889,2.31,8.97,0.26,2.64,1.03,5.91,390,14
+2026-04-21T20:17:36.227004,Cat,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,23.1,5.1,0.782,2.73,10.25,0.91,2.8,0.68,5.62,439,19
+2026-04-21T20:17:54.376564,Cat,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,23.1,8.1,0.879,1.92,10.34,0.24,2.75,0.24,6.16,416,18
+2026-04-21T20:18:10.701451,Cat,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,23.7,6.6,0.84,2.95,9.28,0.63,2.29,0.42,5.64,474,20
+2026-04-21T20:18:21.294875,Cat,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,19.2,5.9,0.825,3.07,5.44,0.24,2.31,0.47,4.63,423,22
+2026-04-21T20:18:40.174088,Cat,Long-form essay,Mixed,Reflective,Mixed,Claude,17.6,7.9,0.889,2.72,6.17,0.0,2.04,0.49,5.31,405,23
+2026-04-21T20:18:55.025998,Cat,Long-form essay,Mixed,Reflective,Mixed,Gemini,20.9,7.3,0.845,2.66,5.05,0.0,2.16,0.27,4.83,376,18
+2026-04-21T20:19:07.819743,Cat,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,20.6,7.5,0.808,2.19,5.6,0.0,2.16,0.24,4.68,411,20
+2026-04-21T20:19:26.559520,Cat,Long-form essay,Mixed,Reflective,Mixed,Claude,17.8,5.1,0.895,2.93,3.67,0.0,1.24,0.49,5.21,409,23
+2026-04-21T20:19:38.508175,Cat,Long-form essay,Mixed,Reflective,Mixed,Gemini,20.9,5.7,0.841,2.81,5.9,0.0,2.59,0.0,4.88,356,17
+2026-04-21T20:19:50.113308,Cat,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,21.1,5.9,0.818,2.0,4.74,0.25,1.92,0.75,4.64,401,19
+2026-04-21T20:20:07.008081,Cat,Long-form essay,Mixed,Reflective,Mixed,Claude,17.5,7.3,0.868,2.24,5.72,0.0,1.42,1.0,5.22,402,23
+2026-04-21T20:20:19.627477,Cat,Long-form essay,Mixed,Reflective,Mixed,Gemini,17.9,7.8,0.833,1.33,5.05,0.0,2.43,0.8,4.68,376,21
+2026-04-21T20:20:33.353126,Sushi,Unconstrained,,,,GPT-4o,20.9,8.2,0.834,3.48,5.0,0.65,2.05,0.22,5.1,460,22
+2026-04-21T20:20:50.983679,Sushi,Unconstrained,,,,Claude,21.6,9.2,0.857,1.86,5.57,0.0,2.18,0.7,5.05,431,20
+2026-04-21T20:21:06.010789,Sushi,Unconstrained,,,,Gemini,22.8,9.8,0.833,1.97,5.48,0.0,3.0,0.0,5.06,456,20
+2026-04-21T20:21:18.071345,Sushi,Unconstrained,,,,GPT-4o,21.6,5.5,0.796,2.31,6.71,0.46,2.5,0.69,5.03,432,20
+2026-04-21T20:21:34.657531,Sushi,Unconstrained,,,,Claude,21.9,8.2,0.855,3.12,5.28,0.0,1.87,1.44,5.0,417,19
+2026-04-21T20:21:47.574369,Sushi,Unconstrained,,,,Gemini,24.0,10.3,0.804,3.03,5.68,0.0,2.16,0.76,4.99,528,22
+2026-04-21T20:21:56.737543,Sushi,Unconstrained,,,,GPT-4o,25.8,7.6,0.796,2.96,6.15,0.0,2.77,1.37,4.94,439,17
+2026-04-21T20:22:13.742589,Sushi,Unconstrained,,,,Claude,19.1,6.0,0.859,2.85,5.23,0.0,1.66,1.19,5.17,421,22
+2026-04-21T20:22:24.222400,Sushi,Unconstrained,,,,Gemini,20.8,11.5,0.82,2.3,4.8,0.0,2.83,0.21,4.95,479,23
+2026-04-21T20:22:53.607240,Sushi,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,22.9,6.8,0.782,2.42,1.69,0.0,2.16,0.0,4.37,413,18
+2026-04-21T20:23:12.228978,Sushi,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,20.5,8.1,0.854,3.34,0.51,0.0,1.91,0.0,4.53,389,19
+2026-04-21T20:23:28.847261,Sushi,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,14.5,6.2,0.834,4.22,3.56,0.0,1.93,0.0,4.66,450,31
+2026-04-21T20:23:40.629480,Sushi,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,19.8,7.3,0.835,2.88,3.37,0.0,2.44,0.24,4.58,416,21
+2026-04-21T20:23:57.199916,Sushi,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,13.2,9.1,0.831,4.18,1.83,0.0,1.37,0.0,4.37,383,29
+2026-04-21T20:24:07.734897,Sushi,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,17.4,4.8,0.837,1.82,3.33,0.0,2.11,0.0,4.7,330,19
+2026-04-21T20:24:21.016539,Sushi,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,23.5,5.5,0.823,3.07,2.6,0.0,2.16,0.0,4.41,423,18
+2026-04-21T20:24:38.292377,Sushi,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,15.3,7.0,0.864,3.39,2.35,0.0,1.45,0.52,4.54,383,25
+2026-04-21T20:24:56.155901,Sushi,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,19.4,5.5,0.791,2.71,4.34,0.0,2.38,0.0,4.57,369,19
+2026-04-21T20:25:14.303523,Sushi,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,24.9,5.2,0.828,2.6,13.0,0.71,2.49,0.24,6.04,423,17
+2026-04-21T20:25:32.328101,Sushi,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,23.9,6.1,0.894,1.97,11.82,0.0,2.56,0.25,6.64,406,17
+2026-04-21T20:25:41.799344,Sushi,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,21.2,6.5,0.896,4.4,12.58,1.26,2.18,0.63,6.23,318,15
+2026-04-21T20:25:51.712246,Sushi,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,21.8,6.9,0.847,3.91,10.8,0.92,2.78,0.23,5.83,435,20
+2026-04-21T20:26:07.250489,Sushi,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,24.4,6.7,0.872,2.17,9.64,0.48,2.47,0.96,6.52,415,17
+2026-04-21T20:26:20.143620,Sushi,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,21.9,6.1,0.883,2.57,12.86,0.29,2.31,1.14,6.25,350,16
+2026-04-21T20:26:31.157963,Sushi,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,25.1,5.0,0.845,3.1,10.64,0.89,2.09,0.89,6.14,451,18
+2026-04-21T20:26:48.860709,Sushi,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,23.0,7.6,0.894,2.42,15.22,0.72,2.83,0.0,6.76,414,18
+2026-04-21T20:27:01.967247,Sushi,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,24.8,9.2,0.882,2.31,9.8,1.15,2.68,1.44,6.12,347,14
+2026-04-21T20:27:13.080879,Sushi,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,20.6,6.7,0.82,1.45,5.81,0.0,2.33,0.48,4.69,413,20
+2026-04-21T20:27:32.653264,Sushi,Long-form essay,Mixed,Reflective,Mixed,Claude,19.0,5.4,0.891,1.68,6.47,0.0,2.1,0.48,5.29,417,22
+2026-04-21T20:27:43.629115,Sushi,Long-form essay,Mixed,Reflective,Mixed,Gemini,23.7,7.5,0.817,2.11,7.53,0.0,2.37,0.3,4.98,332,14
+2026-04-21T20:27:53.418713,Sushi,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,20.6,4.5,0.807,1.7,7.3,0.0,2.34,0.97,4.88,411,20
+2026-04-21T20:28:12.488233,Sushi,Long-form essay,Mixed,Reflective,Mixed,Claude,21.9,7.7,0.874,2.06,6.18,0.0,2.09,0.92,5.2,437,20
+2026-04-21T20:28:25.381465,Sushi,Long-form essay,Mixed,Reflective,Mixed,Gemini,20.3,5.8,0.803,1.64,6.56,0.0,3.37,0.82,4.88,366,18
+2026-04-21T20:28:33.588300,Sushi,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,21.0,7.2,0.799,1.75,8.52,0.0,2.43,0.75,4.9,399,19
+2026-04-21T20:28:51.372566,Sushi,Long-form essay,Mixed,Reflective,Mixed,Claude,22.1,7.9,0.879,2.01,4.52,0.25,2.51,0.5,5.51,398,18
+2026-04-21T20:29:08.185165,Sushi,Long-form essay,Mixed,Reflective,Mixed,Gemini,20.5,5.6,0.811,1.28,4.62,0.0,3.17,0.26,4.79,390,19
+2026-04-21T20:29:19.096230,Rain,Unconstrained,,,,GPT-4o,21.3,5.1,0.834,1.88,6.34,0.0,3.39,0.47,5.04,426,20
+2026-04-21T20:29:38.601390,Rain,Unconstrained,,,,Claude,21.8,12.5,0.874,4.13,2.75,0.0,1.57,1.61,5.03,436,20
+2026-04-21T20:29:48.943707,Rain,Unconstrained,,,,Gemini,17.8,8.9,0.841,6.39,2.56,0.0,1.91,0.0,5.0,391,22
+2026-04-21T20:29:56.694455,Rain,Unconstrained,,,,GPT-4o,19.8,4.9,0.804,3.37,3.85,0.24,2.48,0.0,4.75,416,21
+2026-04-21T20:30:15.036317,Rain,Unconstrained,,,,Claude,20.0,7.0,0.849,3.56,2.38,0.0,1.76,0.48,4.98,421,21
+2026-04-21T20:30:25.390913,Rain,Unconstrained,,,,Gemini,19.6,8.3,0.774,2.81,3.06,0.0,2.33,1.02,4.68,392,20
+2026-04-21T20:30:32.334755,Rain,Unconstrained,,,,GPT-4o,18.7,7.6,0.807,4.2,3.96,0.23,2.43,0.47,4.8,429,23
+2026-04-21T20:30:51.928844,Rain,Unconstrained,,,,Claude,21.6,5.1,0.881,3.94,5.57,0.0,1.94,0.46,5.66,431,20
+2026-04-21T20:31:04.418919,Rain,Unconstrained,,,,Gemini,22.1,8.8,0.823,3.39,4.52,0.0,2.72,0.23,4.95,442,20
+2026-04-21T20:31:18.317073,Rain,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,20.5,5.0,0.791,4.63,1.71,0.0,1.93,0.0,4.59,410,20
+2026-04-21T20:31:35.401193,Rain,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,15.4,7.5,0.85,3.24,0.5,0.0,1.48,0.0,4.4,401,26
+2026-04-21T20:31:45.899287,Rain,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,17.1,6.0,0.855,5.83,1.11,0.0,1.65,0.0,4.79,360,21
+2026-04-21T20:31:58.596391,Rain,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,18.2,5.5,0.78,3.67,1.83,0.0,2.09,0.23,4.49,436,24
+2026-04-21T20:32:16.301881,Rain,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,14.8,8.1,0.843,3.76,0.5,0.0,1.34,0.0,4.47,399,27
+2026-04-21T20:32:27.843728,Rain,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,18.0,8.8,0.825,5.26,1.75,0.0,1.79,0.0,4.76,342,19
+2026-04-21T20:32:38.577046,Rain,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,20.2,5.2,0.78,4.5,1.35,0.0,1.63,0.0,4.34,444,22
+2026-04-21T20:32:55.770174,Rain,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,16.5,8.1,0.837,2.27,2.27,0.0,1.55,0.25,4.67,397,24
+2026-04-21T20:33:10.695462,Rain,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,17.3,5.6,0.825,4.03,2.52,0.0,1.55,0.5,4.72,397,23
+2026-04-21T20:33:20.054939,Rain,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,21.6,5.8,0.843,4.64,8.12,0.23,3.07,0.7,5.93,431,20
+2026-04-21T20:33:37.283950,Rain,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,22.1,7.2,0.892,1.91,10.26,0.48,2.62,0.24,6.09,419,19
+2026-04-21T20:33:49.558352,Rain,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,24.1,10.2,0.897,5.88,10.38,0.35,2.5,0.35,6.48,289,12
+2026-04-21T20:33:59.528731,Rain,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,22.1,5.0,0.817,4.3,8.11,0.72,3.33,0.72,5.6,419,19
+2026-04-21T20:34:18.566284,Rain,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,20.1,5.2,0.909,3.79,12.32,0.24,2.26,0.24,7.16,422,21
+2026-04-21T20:34:30.124510,Rain,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,20.7,7.7,0.859,3.86,9.97,0.32,3.06,0.0,5.99,311,15
+2026-04-21T20:34:39.549080,Rain,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,20.4,6.6,0.802,2.94,10.05,0.49,2.98,0.74,5.88,408,20
+2026-04-21T20:34:56.041488,Rain,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,21.8,8.2,0.867,2.17,9.88,0.24,3.2,0.0,6.11,415,19
+2026-04-21T20:35:09.195432,Rain,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,24.2,9.5,0.846,2.41,9.28,0.34,3.31,0.34,5.97,291,12
+2026-04-21T20:35:18.638838,Rain,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,20.9,5.1,0.812,3.36,4.8,0.0,1.83,0.0,4.68,417,20
+2026-04-21T20:35:37.058118,Rain,Long-form essay,Mixed,Reflective,Mixed,Claude,18.9,6.4,0.845,3.37,3.61,0.0,1.5,0.48,5.16,416,22
+2026-04-21T20:35:48.352500,Rain,Long-form essay,Mixed,Reflective,Mixed,Gemini,23.7,6.0,0.856,3.57,1.95,0.0,2.17,0.0,4.98,308,13
+2026-04-21T20:35:58.756949,Rain,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,21.4,6.0,0.797,3.93,3.19,0.0,1.61,0.25,4.78,407,19
+2026-04-21T20:36:17.041957,Rain,Long-form essay,Mixed,Reflective,Mixed,Claude,20.4,8.2,0.873,1.87,3.97,0.0,2.1,0.23,5.19,428,21
+2026-04-21T20:36:27.663032,Rain,Long-form essay,Mixed,Reflective,Mixed,Gemini,19.2,6.9,0.827,3.07,2.45,0.0,2.43,0.0,5.01,326,17
+2026-04-21T20:36:37.978325,Rain,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,18.4,5.6,0.801,3.22,2.97,0.0,1.54,0.0,4.7,404,22
+2026-04-21T20:36:56.354773,Rain,Long-form essay,Mixed,Reflective,Mixed,Claude,15.7,5.9,0.917,4.41,2.94,0.0,2.03,0.25,5.72,408,26
+2026-04-21T20:37:11.730803,Rain,Long-form essay,Mixed,Reflective,Mixed,Gemini,20.1,11.6,0.84,3.24,2.0,0.0,1.98,0.5,4.86,401,20
+2026-04-21T20:37:20.925520,Home,Unconstrained,,,,GPT-4o,21.1,8.4,0.788,1.9,3.33,0.71,2.38,0.95,4.54,421,20
+2026-04-21T20:37:38.448460,Home,Unconstrained,,,,Claude,26.4,11.9,0.833,2.36,3.31,0.0,2.11,0.95,4.66,423,16
+2026-04-21T20:37:48.177951,Home,Unconstrained,,,,Gemini,20.3,9.6,0.797,1.72,2.71,0.25,1.94,0.99,4.69,406,20
+2026-04-21T20:37:57.937952,Home,Unconstrained,,,,GPT-4o,23.6,6.0,0.772,2.35,4.0,0.0,2.43,1.18,4.51,425,18
+2026-04-21T20:38:15.760277,Home,Unconstrained,,,,Claude,22.8,10.3,0.797,1.15,5.77,0.0,1.84,0.69,4.68,433,19
+2026-04-21T20:38:25.551284,Home,Unconstrained,,,,Gemini,21.2,8.8,0.796,2.12,3.53,0.24,2.79,0.94,4.76,425,20
+2026-04-21T20:38:34.682409,Home,Unconstrained,,,,GPT-4o,19.1,5.3,0.779,0.95,4.28,0.24,3.11,0.95,4.38,421,22
+2026-04-21T20:38:52.898447,Home,Unconstrained,,,,Claude,24.8,12.0,0.842,1.9,2.38,0.0,1.91,0.95,4.93,421,17
+2026-04-21T20:39:07.675796,Home,Unconstrained,,,,Gemini,20.6,9.6,0.785,1.7,2.92,0.24,2.42,1.46,4.56,411,20
+2026-04-21T20:39:12.875710,Home,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,26.1,7.6,0.8,4.07,3.35,0.0,2.56,0.0,4.48,418,16
+2026-04-21T20:39:32.554835,Home,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,25.4,6.8,0.837,2.96,0.74,0.0,1.58,0.0,4.56,406,16
+2026-04-21T20:39:43.592305,Home,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,19.5,8.1,0.806,1.35,1.62,0.0,2.73,0.0,4.55,370,19
+2026-04-21T20:39:54.758707,Home,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,19.9,3.9,0.828,3.6,1.44,0.0,1.73,0.0,4.61,417,21
+2026-04-21T20:40:14.426386,Home,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,14.9,6.1,0.854,3.73,0.75,0.0,1.69,0.25,4.52,402,27
+2026-04-21T20:40:26.662519,Home,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,13.7,5.5,0.824,1.7,1.7,0.24,2.02,0.0,4.5,412,30
+2026-04-21T20:40:37.671350,Home,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,19.6,6.0,0.796,3.24,1.16,0.0,1.88,0.0,4.33,432,22
+2026-04-21T20:40:56.325027,Home,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,16.3,9.3,0.835,3.54,1.18,0.0,1.87,0.24,4.37,424,26
+2026-04-21T20:41:10.754180,Home,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,16.1,6.1,0.802,3.32,1.33,0.0,1.76,0.44,4.58,452,28
+2026-04-21T20:41:18.832734,Home,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,21.4,4.6,0.804,3.74,11.21,1.4,2.66,1.17,5.61,428,20
+2026-04-21T20:41:40.231107,Home,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,20.5,7.5,0.871,2.56,9.53,0.0,2.03,0.0,6.31,430,21
+2026-04-21T20:41:54.849483,Home,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,24.7,7.7,0.888,1.89,9.16,0.81,2.26,2.16,5.97,371,15
+2026-04-21T20:42:06.558133,Home,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,20.7,5.0,0.786,2.76,7.37,1.15,2.82,1.61,5.42,434,21
+2026-04-21T20:42:23.763805,Home,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,24.9,9.2,0.872,2.6,11.82,0.0,2.31,0.95,6.22,423,17
+2026-04-21T20:42:39.514338,Home,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,24.3,7.7,0.836,1.65,6.59,0.82,2.68,0.55,5.72,364,15
+2026-04-21T20:42:48.122161,Home,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,21.9,6.8,0.793,2.05,8.2,0.46,2.81,1.14,5.45,439,20
+2026-04-21T20:43:05.774150,Home,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,18.1,5.5,0.868,4.56,10.79,0.24,2.08,0.0,6.52,417,23
+2026-04-21T20:43:16.274954,Home,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,21.2,5.4,0.83,2.35,9.71,0.88,2.6,0.29,5.7,340,16
+2026-04-21T20:43:25.353608,Home,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,21.9,5.3,0.789,2.05,2.74,0.23,2.04,0.23,4.35,438,20
+2026-04-21T20:43:43.885975,Home,Long-form essay,Mixed,Reflective,Mixed,Claude,22.1,11.0,0.843,2.63,4.06,0.0,2.04,0.24,5.02,419,19
+2026-04-21T20:43:53.773948,Home,Long-form essay,Mixed,Reflective,Mixed,Gemini,25.3,8.1,0.848,2.54,4.24,0.28,2.31,0.0,4.67,354,14
+2026-04-21T20:44:04.709103,Home,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,21.4,9.0,0.794,2.8,3.03,0.0,1.96,0.23,4.48,429,20
+2026-04-21T20:44:22.787431,Home,Long-form essay,Mixed,Reflective,Mixed,Claude,20.8,7.9,0.87,3.54,6.06,0.25,1.96,0.0,5.14,396,19
+2026-04-21T20:44:33.788202,Home,Long-form essay,Mixed,Reflective,Mixed,Gemini,20.2,10.7,0.796,1.46,4.08,0.29,1.95,1.17,4.55,343,17
+2026-04-21T20:44:41.021335,Home,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,21.7,8.8,0.81,3.59,3.33,0.26,2.08,0.0,4.56,390,18
+2026-04-21T20:44:59.501703,Home,Long-form essay,Mixed,Reflective,Mixed,Claude,21.5,8.0,0.892,2.44,3.18,0.0,1.4,0.49,5.1,409,19
+2026-04-21T20:45:10.436742,Home,Long-form essay,Mixed,Reflective,Mixed,Gemini,18.0,9.6,0.816,2.61,3.27,0.33,1.73,0.65,4.82,306,17
+2026-04-21T20:45:18.450627,Silence,Unconstrained,,,,GPT-4o,19.9,5.3,0.808,2.51,8.45,0.68,2.16,0.68,4.87,438,22
+2026-04-21T20:45:36.779140,Silence,Unconstrained,,,,Claude,14.9,7.8,0.876,2.64,8.89,0.0,1.98,0.48,5.43,416,28
+2026-04-21T20:45:48.040508,Silence,Unconstrained,,,,Gemini,21.3,8.0,0.842,3.7,8.89,0.25,2.25,0.49,5.15,405,19
+2026-04-21T20:45:55.583051,Silence,Unconstrained,,,,GPT-4o,18.7,3.7,0.795,3.02,10.23,0.0,2.21,0.7,4.9,430,23
+2026-04-21T20:46:14.152047,Silence,Unconstrained,,,,Claude,22.3,10.7,0.842,2.13,8.75,0.0,2.19,0.71,5.15,423,19
+2026-04-21T20:46:25.082517,Silence,Unconstrained,,,,Gemini,22.7,7.8,0.823,1.76,8.15,0.22,3.14,0.66,4.91,454,20
+2026-04-21T20:46:33.849311,Silence,Unconstrained,,,,GPT-4o,18.6,7.5,0.812,2.24,8.05,0.45,2.78,0.45,4.8,447,24
+2026-04-21T20:46:50.719730,Silence,Unconstrained,,,,Claude,21.8,7.9,0.845,2.76,8.05,0.0,2.17,0.0,5.12,435,20
+2026-04-21T20:46:58.587923,Silence,Unconstrained,,,,Gemini,16.6,7.8,0.77,1.34,8.24,0.0,2.38,0.45,4.64,449,27
+2026-04-21T20:47:08.656809,Silence,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,23.5,6.2,0.802,3.31,3.31,0.0,1.91,0.24,4.36,423,18
+2026-04-21T20:47:26.360895,Silence,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,11.9,7.6,0.853,2.89,2.63,0.0,1.81,0.0,4.62,380,32
+2026-04-21T20:47:41.461480,Silence,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,17.0,7.1,0.818,3.19,2.7,0.0,1.67,0.25,4.57,407,24
+2026-04-21T20:47:52.169943,Silence,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,19.7,5.6,0.79,3.38,2.17,0.0,2.0,0.48,4.47,414,21
+2026-04-21T20:48:08.549683,Silence,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,13.5,6.5,0.853,2.3,1.79,0.0,1.47,1.02,4.54,391,29
+2026-04-21T20:48:21.018086,Silence,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,14.6,9.0,0.796,2.03,3.3,0.0,1.91,0.0,4.4,394,27
+2026-04-21T20:48:29.626782,Silence,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,21.4,5.2,0.832,3.03,3.73,0.0,2.09,0.47,4.69,429,20
+2026-04-21T20:48:48.175808,Silence,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,13.0,7.4,0.832,2.17,1.2,0.0,1.82,0.0,4.46,415,32
+2026-04-21T20:48:59.794032,Silence,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,16.7,10.9,0.811,1.63,2.72,0.0,2.17,0.0,4.54,368,22
+2026-04-21T20:49:07.620556,Silence,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,18.1,5.1,0.821,1.68,15.11,0.48,2.84,0.24,5.54,417,23
+2026-04-21T20:49:24.379897,Silence,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,18.9,6.5,0.846,1.2,12.98,0.0,2.12,0.96,6.25,416,22
+2026-04-21T20:49:36.492336,Silence,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,20.4,5.6,0.847,3.98,11.62,0.61,2.69,0.31,5.93,327,16
+2026-04-21T20:49:45.015619,Silence,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,20.0,5.8,0.854,3.1,14.76,0.71,2.47,0.71,5.78,420,21
+2026-04-21T20:50:03.558008,Silence,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,16.9,6.0,0.865,2.47,15.31,0.0,2.5,0.25,6.41,405,24
+2026-04-21T20:50:18.094294,Silence,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,21.4,5.4,0.865,3.8,14.62,1.17,3.15,0.29,5.65,342,16
+2026-04-21T20:50:27.796599,Silence,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,22.4,5.9,0.816,2.23,13.39,0.67,2.61,0.89,5.57,448,20
+2026-04-21T20:50:45.823174,Silence,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,23.4,9.8,0.859,1.19,13.3,0.24,2.65,0.24,6.19,421,18
+2026-04-21T20:50:56.664983,Silence,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,22.8,3.7,0.856,3.76,11.6,0.63,2.5,0.31,5.76,319,14
+2026-04-21T20:51:04.255112,Silence,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,20.9,6.1,0.831,2.15,6.22,0.0,2.27,0.96,4.72,418,20
+2026-04-21T20:51:23.595706,Silence,Long-form essay,Mixed,Reflective,Mixed,Claude,16.2,6.2,0.867,1.66,9.24,0.24,2.0,0.24,5.39,422,26
+2026-04-21T20:51:35.291454,Silence,Long-form essay,Mixed,Reflective,Mixed,Gemini,22.0,7.0,0.838,1.77,5.56,0.0,2.46,0.0,4.69,396,18
+2026-04-21T20:51:42.139297,Silence,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,20.7,5.8,0.785,2.07,7.59,0.0,2.06,0.0,4.57,435,21
+2026-04-21T20:52:00.325157,Silence,Long-form essay,Mixed,Reflective,Mixed,Claude,18.4,8.3,0.861,2.84,8.75,0.0,1.89,0.0,5.22,423,23
+2026-04-21T20:52:15.315774,Silence,Long-form essay,Mixed,Reflective,Mixed,Gemini,21.6,12.2,0.794,1.46,5.6,0.24,2.37,0.24,4.63,411,19
+2026-04-21T20:52:23.503613,Silence,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,19.9,5.8,0.791,2.26,7.54,0.25,2.37,1.26,4.66,398,20
+2026-04-21T20:52:41.720855,Silence,Long-form essay,Mixed,Reflective,Mixed,Claude,20.5,6.5,0.879,3.41,7.56,0.0,1.85,0.0,5.18,410,20
+2026-04-21T20:52:52.556593,Silence,Long-form essay,Mixed,Reflective,Mixed,Gemini,17.7,8.3,0.807,1.89,5.39,0.0,2.37,0.54,4.86,371,21
+2026-04-21T20:53:08.959264,Childhood,Unconstrained,,,,GPT-4o,19.6,6.0,0.812,2.44,4.22,0.0,2.21,0.89,4.88,450,23
+2026-04-21T20:53:26.980661,Childhood,Unconstrained,,,,Claude,20.5,7.4,0.87,3.71,3.71,0.0,1.58,0.7,5.19,431,21
+2026-04-21T20:53:39.579807,Childhood,Unconstrained,,,,Gemini,24.2,8.5,0.809,3.09,4.33,0.0,2.33,0.82,4.94,485,20
+2026-04-21T20:53:48.297449,Childhood,Unconstrained,,,,GPT-4o,21.3,5.7,0.821,2.35,4.69,0.23,2.49,1.88,4.73,426,20
+2026-04-21T20:54:07.610031,Childhood,Unconstrained,,,,Claude,31.1,9.9,0.861,2.07,5.75,0.23,2.11,0.0,5.31,435,14
+2026-04-21T20:54:17.210822,Childhood,Unconstrained,,,,Gemini,18.7,9.8,0.83,4.07,3.82,0.25,2.0,0.51,4.99,393,21
+2026-04-21T20:54:26.526508,Childhood,Unconstrained,,,,GPT-4o,22.9,7.1,0.822,2.52,4.59,0.0,2.42,0.46,5.06,436,19
+2026-04-21T20:54:44.780480,Childhood,Unconstrained,,,,Claude,24.8,8.9,0.883,3.56,3.56,0.0,1.55,1.66,5.17,421,17
+2026-04-21T20:54:51.997203,Childhood,Unconstrained,,,,Gemini,17.7,7.6,0.806,2.83,6.84,0.0,2.8,0.94,5.12,424,24
+2026-04-21T20:54:59.987954,Childhood,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,20.4,4.4,0.797,2.1,1.4,0.0,2.05,0.0,4.29,428,21
+2026-04-21T20:55:18.380782,Childhood,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,20.8,6.8,0.818,2.53,0.25,0.0,1.33,0.0,4.33,396,19
+2026-04-21T20:55:28.660353,Childhood,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,14.7,8.2,0.805,3.0,1.36,0.0,1.59,0.0,4.34,367,25
+2026-04-21T20:55:37.480178,Childhood,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,21.1,5.8,0.816,2.6,1.65,0.0,1.87,0.47,4.39,423,20
+2026-04-21T20:55:55.181421,Childhood,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,21.7,8.0,0.821,2.67,0.24,0.0,1.38,0.49,4.22,412,19
+2026-04-21T20:56:03.444797,Childhood,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,15.2,5.1,0.816,3.28,2.46,0.0,1.62,0.55,4.47,366,24
+2026-04-21T20:56:17.085108,Childhood,Lyric essay / autofiction,First person,Narrative,Concrete,GPT-4o,19.9,5.9,0.819,2.87,1.44,0.0,1.75,0.0,4.34,418,21
+2026-04-21T20:56:36.847352,Childhood,Lyric essay / autofiction,First person,Narrative,Concrete,Claude,13.2,9.2,0.884,4.79,0.5,0.0,1.48,0.76,4.58,397,30
+2026-04-21T20:56:51.189484,Childhood,Lyric essay / autofiction,First person,Narrative,Concrete,Gemini,18.7,9.5,0.837,4.23,1.56,0.0,1.94,0.0,4.55,449,24
+2026-04-21T20:57:00.367567,Childhood,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,21.2,5.1,0.861,3.53,8.71,0.71,2.24,0.71,6.24,425,20
+2026-04-21T20:57:17.663208,Childhood,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,21.1,6.0,0.887,3.75,10.75,0.5,2.36,0.75,6.21,400,19
+2026-04-21T20:57:29.516160,Childhood,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,23.9,5.4,0.842,2.99,8.36,0.6,2.71,0.9,6.16,335,14
+2026-04-21T20:57:35.918650,Childhood,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,22.8,5.2,0.845,4.38,8.99,1.15,2.31,0.92,5.98,434,19
+2026-04-21T20:57:54.737724,Childhood,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,22.7,3.1,0.905,4.86,10.88,0.69,2.15,0.69,6.77,432,19
+2026-04-21T20:58:06.503408,Childhood,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,30.3,7.0,0.868,2.97,5.28,0.33,2.64,1.32,5.97,303,10
+2026-04-21T20:58:13.238822,Childhood,Philosophical argument,Impersonal,Argumentative,Abstract,GPT-4o,21.5,5.5,0.818,2.09,9.3,0.7,2.78,2.33,5.68,430,20
+2026-04-21T20:58:30.215274,Childhood,Philosophical argument,Impersonal,Argumentative,Abstract,Claude,20.2,7.2,0.901,2.47,12.59,0.25,2.52,0.25,6.89,405,20
+2026-04-21T20:58:42.279100,Childhood,Philosophical argument,Impersonal,Argumentative,Abstract,Gemini,23.8,7.4,0.887,3.3,8.71,0.6,2.0,1.5,6.55,333,14
+2026-04-21T20:58:52.228503,Childhood,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,20.4,5.7,0.825,2.7,2.94,0.0,2.12,0.49,4.72,408,20
+2026-04-21T20:59:12.190782,Childhood,Long-form essay,Mixed,Reflective,Mixed,Claude,24.3,8.7,0.907,2.42,5.08,0.0,1.85,0.24,5.34,413,17
+2026-04-21T20:59:26.984369,Childhood,Long-form essay,Mixed,Reflective,Mixed,Gemini,21.3,7.3,0.823,2.72,3.47,0.0,2.32,0.99,4.98,404,19
+2026-04-21T20:59:36.367269,Childhood,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,21.3,4.2,0.783,1.73,4.7,0.0,2.78,0.25,4.6,404,19
+2026-04-21T20:59:53.649371,Childhood,Long-form essay,Mixed,Reflective,Mixed,Claude,20.8,7.9,0.86,2.53,5.81,0.0,2.19,0.0,5.26,396,19
+2026-04-21T21:00:06.255499,Childhood,Long-form essay,Mixed,Reflective,Mixed,Gemini,19.1,6.9,0.828,2.88,4.45,0.0,2.67,0.79,4.79,382,20
+2026-04-21T21:00:15.457056,Childhood,Long-form essay,Mixed,Reflective,Mixed,GPT-4o,19.9,7.6,0.826,2.27,4.03,0.0,2.67,1.01,4.64,397,20
+2026-04-21T21:00:33.586060,Childhood,Long-form essay,Mixed,Reflective,Mixed,Claude,24.3,9.3,0.862,1.45,3.87,0.0,1.96,0.97,5.01,413,17
+2026-04-21T21:00:55.410643,Childhood,Long-form essay,Mixed,Reflective,Mixed,Gemini,28.1,8.4,0.822,1.47,4.61,0.0,2.86,0.84,4.85,477,17
+2026-04-22T17:49:46.862663,good writing,Personal essay (Montaigne mode),First person,Reflective,Concrete,GPT-4o,26.1,6.6,0.775,2.93,4.05,0.0,2.23,0.23,4.4,444,17
+2026-04-22T17:49:46.863624,good writing,Personal essay (Montaigne mode),First person,Reflective,Concrete,Claude,20.4,8.9,0.842,2.46,3.69,0.0,1.26,0.49,4.69,407,20
+2026-04-22T17:49:46.863669,good writing,Personal essay (Montaigne mode),First person,Reflective,Concrete,Gemini,19.3,7.3,0.865,2.88,2.02,0.29,1.5,0.29,4.76,347,18
+2026-04-22T17:51:05.914751,digital humanites,Empirical argument,Impersonal,Argumentative,Concrete,GPT-4o,24.2,4.4,0.849,5.28,9.4,0.69,2.29,0.69,6.44,436,18
+2026-04-22T17:51:05.914906,digital humanites,Empirical argument,Impersonal,Argumentative,Concrete,Claude,21.6,8.8,0.897,2.19,8.03,0.49,2.19,0.0,6.68,411,19
+2026-04-22T17:51:05.915072,digital humanites,Empirical argument,Impersonal,Argumentative,Concrete,Gemini,27.4,11.4,0.883,3.37,5.9,0.84,2.24,0.84,6.13,356,13
+2026-04-22T18:01:11.234085,inequality in sports,Empirical argument,Impersonal,Argumentative,Concrete,GPT-4o,22.1,5.3,0.874,2.86,7.62,0.95,3.05,0.71,6.01,420,19
+2026-04-22T18:01:11.234952,inequality in sports,Empirical argument,Impersonal,Argumentative,Concrete,Claude,20.4,8.2,0.872,4.18,10.32,0.25,2.23,0.25,6.15,407,20
+2026-04-22T18:01:11.235030,inequality in sports,Empirical argument,Impersonal,Argumentative,Concrete,Gemini,25.2,8.6,0.862,3.04,8.18,1.4,2.84,0.23,5.93,428,17
+2026-04-22T18:02:43.679141,technology and society,Philosophical memoir,First person,Reflective,Abstract,GPT-4o,20.9,4.9,0.812,2.28,8.45,0.23,2.7,0.0,4.77,438,21
+2026-04-22T18:02:43.679928,technology and society,Philosophical memoir,First person,Reflective,Abstract,Claude,29.9,7.4,0.857,2.15,4.55,0.0,1.31,0.24,5.23,418,14
+2026-04-22T18:02:43.680001,technology and society,Philosophical memoir,First person,Reflective,Abstract,Gemini,22.8,8.5,0.841,3.0,6.93,0.0,1.8,0.23,5.01,433,19
+2026-05-28T12:16:16.735756,good writing,Unconstrained,None,None,None,GPT-4o,19.0,5.8,0.825,2.15,7.18,0.48,2.33,1.44,5.23,418,22
+2026-05-28T12:16:16.736019,good writing,Unconstrained,None,None,None,Claude,20.0,6.1,0.903,4.13,6.3,0.22,1.83,0.22,5.96,460,23
+2026-05-28T12:16:16.736060,good writing,Unconstrained,None,None,None,Gemini,20.3,7.4,0.866,4.45,5.85,0.7,2.16,1.87,5.44,427,21
+2026-05-28T12:18:34.448383,good writing,Unconstrained,None,None,None,GPT-4o,19.4,5.7,0.831,3.43,9.07,0.74,2.47,1.72,5.45,408,21
+2026-05-28T12:18:34.449327,good writing,Unconstrained,None,None,None,Claude,18.5,6.7,0.895,3.53,7.29,0.24,1.95,0.24,5.78,425,23
+2026-05-28T12:18:34.449374,good writing,Unconstrained,None,None,None,Gemini,17.2,6.7,0.858,3.36,6.5,0.45,1.98,1.57,5.64,446,26
+2026-05-28T12:22:54.733777,good writing,Unconstrained,None,None,None,GPT-4o,18.3,6.0,0.827,3.33,9.03,0.71,2.36,0.71,5.2,421,23
+2026-05-28T12:22:54.734111,good writing,Unconstrained,None,None,None,Claude,22.6,6.1,0.892,4.66,9.56,0.23,1.88,0.0,6.3,429,19
+2026-05-28T12:22:54.734154,good writing,Unconstrained,None,None,None,Gemini,17.9,4.6,0.863,4.62,6.35,0.38,1.7,0.77,5.63,520,29
+2026-05-28T12:22:54.734188,good writing,Unconstrained,None,None,None,Custom,17.3,7.4,0.789,3.3,6.04,0.27,1.56,0.55,5.03,364,21
+2026-05-28T12:35:55.479993,future,Unconstrained,None,None,None,Gemini,23.7,7.9,0.827,4.49,9.83,0.28,2.77,0.28,5.82,356,15
