@@ -3,7 +3,7 @@
 An interactive Dash/Plotly dashboard for stylometric comparison of large language models.
 Generates text from GPT-4o, Claude Sonnet, Gemini 2.5 Flash, or any Ollama/LM Studio-compatible local model on a user-supplied topic, then visualizes nine linguistic features to reveal stylometric tendencies across probability-driven language model outputs
 
----
+
 
 
 | File | Description |
@@ -13,7 +13,7 @@ Generates text from GPT-4o, Claude Sonnet, Gemini 2.5 Flash, or any Ollama/LM St
 | `.env.example` | API key template |
 | `requirements.txt` | Python dependencies |
 
----
+
 
 ## Setup & run
 
@@ -36,7 +36,7 @@ python RJChang_llm_dash.py
 # → http://127.0.0.1:8050
 ```
 
----
+
 
 ## API keys
 
@@ -54,7 +54,7 @@ and click *Save keys for this session*. Keys are stored only in browser session 
 If no keys are configured, the dashboard still runs in **corpus-only mode** —
 all visualizations drawing from `corpus.csv` remain fully functional.
 
----
+
 
 ## Model configuration
 
@@ -66,7 +66,7 @@ The Settings panel also controls which models to include in each generation run:
   - Model name (e.g. `qwen3.5:4b`, `gemma3:4b`)
   - Optional API key, system prompt, temperature, max tokens
 
----
+
 
 ## Visualizations
 
@@ -80,7 +80,7 @@ The Settings panel also controls which models to include in each generation run:
 - Top bigrams per model
 - Shared vocabulary network
 - Session fingerprint heatmap (z-scored, all runs)
----
+
 
 ## Research context
 
